@@ -76,4 +76,4 @@ with sync_playwright() as p:
 soup = BeautifulSoup(html_content, "html.parser")
 bloques = soup.find_all("article")
 if not bloques:
-    bloques = soup.find_all(
+    bloques = soup.find_all(["div", "tr", "li"], class_=re.compile(r'item|card|program|schedule|show|event', re.I))
