@@ -92,60 +92,11 @@ for b in bloques:
         continue
     hora_ini = match_h.group(1).zfill(5)
 
-    # Limpiar textos de UI / botones al final si aparecen
-    texto_limpio = re.sub(r'\b(Agendar|Google Calendar|Descargar|\.ics)\b', '', texto_completo, flags=re.I)
+    # Limpiar "Al aire" y textos de UI / botones en cualquier parte del bloque
+    texto_limpio = re.sub(r'\bal\s+aire\b[\s\.\:\-–·]*', '', texto_completo, flags=re.I)
+    texto_limpio = re.sub(r'\b(Agendar|Google Calendar|Descargar|\.ics)\b', '', texto_limpio, flags=re.I)
     texto_limpio = re.sub(r'\s+', ' ', texto_limpio).strip()
 
     # Separar usando "Horario HH:MM – HH:MM Episodio ..."
     match_sep = re.search(
-        r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?(.+?)\s+Horario\s+\d{1,2}:\d{2}\s*[–\-]\s*\d{1,2}:\d{2}\s+(?:Episodio\s+)?(.*)$',
-        texto_limpio,
-        flags=re.I
-    )
-
-    if match_sep:
-        titulo = match_sep.group(1).strip()
-        descripcion = match_sep.group(2).strip()
-    else:
-        # Respaldo si algún bloque no trae la palabra "Horario"
-        titulo = re.sub(r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?', '', texto_limpio, flags=re.I)
-        titulo = re.sub(r'\b\d{1,2}:\d{2}\b', '', titulo).strip()
-        descripcion = ""
-
-    # Evitar duplicados inmediatos
-    if programas_raw and programas_raw[-1]["inicio"] == hora_ini and programas_raw[-1]["programa"] == titulo:
-        continue
-
-    programas_raw.append({
-        "inicio": hora_ini,
-        "programa": titulo,
-        "descripcion": descripcion
-    })
-
-# 4. Formatear grilla EPG
-filas_epg = [
-    ["Dia", "Inicio", "Fin", "Programa", "Descripcion"]
-]
-
-for i in range(len(programas_raw)):
-    p_curr = programas_raw[i]
-    
-    if i > 0:
-        hora_prev = programas_raw[i-1]["inicio"]
-        hora_curr = p_curr["inicio"]
-        if hora_prev >= "20:00" and hora_curr < "06:00":
-            indice_dia = (indice_dia + 1) % 7
-
-    dia_nombre = dias_mapa[indice_dia]
-
-    if i < len(programas_raw) - 1:
-        fin = programas_raw[i+1]["inicio"]
-    else:
-        fin = programas_raw[0]["inicio"]
-
-    filas_epg.append([dia_nombre, p_curr["inicio"], fin, p_curr["programa"], p_curr["descripcion"]])
-
-# 5. Volcar en Google Sheets
-sheet.clear()
-sheet.update(range_name='A1', values=filas_epg)
-print(f"¡Éxito! Se actualizaron {len(filas_epg)-1} registros desde /horarios en JapanMotion (pestaña {NOMBRE_PESTANA}).")
+        r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?(.+?)\s+Horario\s+\d{1,2}:\d{2}\s*
