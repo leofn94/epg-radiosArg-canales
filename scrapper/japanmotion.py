@@ -24,6 +24,7 @@ credentials = Credentials.from_service_account_info(credentials_info, scopes=SCO
 client = gspread.authorize(credentials)
 
 SPREADSHEET_ID = "1JKs0R5aFs4uWMBFDAuVtf2-hDDYd87ZkibTqFV600Rs"
+NOMBRE_PESTANA = "JPM"
 
 def abrir_sheet_con_reintento(spreadsheet_id, nombre_pestana=None, max_intentos=5):
     for intento in range(1, max_intentos + 1):
