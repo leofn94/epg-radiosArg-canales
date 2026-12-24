@@ -710,10 +710,6 @@
     <title lang="es">Cine en Casa</title>
     <desc lang="es">Ciclo de películas para acompañar la madrugada.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="retromagico.ar">
-    <title lang="es">Iron Man</title>
-    <desc lang="es">El magnate Tony Stark viste su armadura de alta tecnología para combatir a supervillanos e imperios criminales.</desc>
-  </programme>
   <programme start="20261224193000 -0300" stop="20261224200000 -0300" channel="retromagico.ar">
     <title lang="es">Transformers</title>
     <desc lang="es">La lucha épica entre los heroicos Autobots y los malvados Decepticons por el destino del universo.</desc>
@@ -1045,10 +1041,6 @@
   <programme start="20261227020000 -0300" stop="20261227073000 -0300" channel="retromagico.ar">
     <title lang="es">Maratoon Cartoons</title>
     <desc lang="es">Maratón ininterrumpido con las mejores series animadas clásicas.</desc>
-  </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="magickids.ar">
-    <title lang="es">Slam Dunk</title>
-    <desc lang="es">Hanamichi Sakuragi ingresa al equipo de baloncesto de la preparatoria Shohoku para impresionar a una chica y descubre una pasión arrolladora por la cancha.</desc>
   </programme>
   <programme start="20261224193000 -0300" stop="20261224200000 -0300" channel="magickids.ar">
     <title lang="es">Sakura Card Captor</title>
@@ -1490,9 +1482,9 @@
     <title lang="es">Dragon Ball Z</title>
     <desc lang="es">Goku y los Guerreros Z defienden la Tierra de feroces invasores alienígenas, androides destructivos y entidades cósmicas mientras superan los límites de su poder Saiyajin.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="locomotion1.ar">
-    <title lang="es">Los Cazadores de Duendes</title>
-    <desc lang="es">Un grupo de jóvenes es arrastrado hacia el mundo mágico de Elfwood, donde deberán reunir los fragmentos dispersos del Libro de los Hechizos antes de que caigan en manos del malvado Gorgon. En este mundo de elfos, dragones y criaturas fantásticas, los cazadores descubrirán poderes que desconocían y forjarán una amistad capaz de salvar dos mundos.</desc>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="magickids.ar">
+    <title lang="es">Escuela De Detectives</title>
+    <desc lang="es">Kyu y sus talentosos compañeros en la selecta Clase DDS enfrentan enigmas policiales de alta complejidad desafiando a la mente maestra criminal de Plutón.</desc>
   </programme>
   <programme start="20261224193000 -0300" stop="20261224200000 -0300" channel="locomotion1.ar">
     <title lang="es">Soul Hunter</title>
@@ -1934,247 +1926,252 @@
     <title lang="es">Lost Universe</title>
     <desc lang="es">Kain Blueriver es un joven cazador de problemas que viaja por el universo a bordo de Canal, una nave espacial con inteligencia artificial propia. Junto a la detective Millie y la misteriosa Canal, Kain enfrenta peligros cósmicos, organizaciones criminales y secretos del pasado en un universo donde la magia y la tecnología coexisten.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="mitv.ar">
-    <title lang="es">El Agente 86</title>
-    <desc lang="es">Maxwell Smart, ahora jefe de Control, tiene que lidiar con su propio y torpe agente secreto: su hijo Zach.</desc>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="locomotion1.ar">
+    <title lang="es">Evangelion</title>
+    <desc lang="es">En el año 2015, la humanidad enfrenta el ataque de gigantescas criaturas llamadas Ángeles. Shinji Ikari, un adolescente inseguro, es reclutado por su padre para pilotar el EVA-01, un colosal robot biológico de la organización NERV. Pero detrás de la guerra contra los Ángeles se ocultan oscuros secretos sobre el origen de la humanidad y el verdadero propósito de los EVA.</desc>
   </programme>
-  <programme start="20261224193000 -0300" stop="20261224203000 -0300" channel="mitv.ar">
-    <title lang="es">Babylon 5</title>
-    <desc lang="es">En una colosal estación espacial de cinco millas de largo diseñada como territorio neutral, diplomáticos humanos y alienígenas intentan mantener una frágil paz galáctica mientras oscuras conspiraciones amenazan con desatar la guerra.</desc>
-  </programme>
-  <programme start="20261224203000 -0300" stop="20261224213000 -0300" channel="mitv.ar">
-    <title lang="es">La Mujer Bionica ( Documentales Lunes)</title>
-    <desc lang="es">Tras sufrir un trágico accidente de paracaidismo, la tenista Jaime Sommers es reconstruida con implantes cibernéticos que le otorgan fuerza, velocidad y un oído sobrehumanos, los cuales usa para trabajar como agente secreta.</desc>
-  </programme>
-  <programme start="20261224213000 -0300" stop="20261224223000 -0300" channel="mitv.ar">
-    <title lang="es">El Monk</title>
-    <desc lang="es">Adrian Monk es un brillante detective privado de San Francisco cuya agudeza inductiva es impecable, pero debe lidiar constantemente con su trastorno obsesivo-compulsivo y fobias para resolver los crímenes más intrincados.</desc>
-  </programme>
-  <programme start="20261224223000 -0300" stop="20261224233000 -0300" channel="mitv.ar">
-    <title lang="es">Daniel Boome</title>
-  </programme>
-  <programme start="20261224233000 -0300" stop="20261225001000 -0300" channel="mitv.ar">
-    <title lang="es">El Septimo Cielo De Lunes A Jueves</title>
-    <desc lang="es">El reverendo Eric Camden y su esposa Annie guían a sus siete hijos a través de las complejidades del crecimiento, la fe, las tentaciones de la adolescencia y los dilemas morales del día a día en una conmovedora historia familiar.</desc>
-  </programme>
-  <programme start="20261225001000 -0300" stop="20261225010000 -0300" channel="mitv.ar">
-    <title lang="es">Documentales ( Dependiendo De Cine Estelar Los Viernes)</title>
-    <desc lang="es">La pantalla se ilumina con grandes producciones cinematográficas, éxitos de taquilla y memorables historias de acción, suspenso y romance protagonizadas por las estrellas más icónicas de la industria.</desc>
-  </programme>
-  <programme start="20261225010000 -0300" stop="20261225013000 -0300" channel="mitv.ar">
-    <title lang="es">Scooby Do</title>
-    <desc lang="es">A bordo de la Máquina del Misterio, Fred, Daphne, Velma, Shaggy y el asustadizo perro Scooby-Doo recorren el país investigando apariciones sobrenaturales para desenmascarar a los villanos reales que se esconden tras las máscaras.</desc>
-  </programme>
-  <programme start="20261225013000 -0300" stop="20261225020000 -0300" channel="mitv.ar">
-    <title lang="es">Sailor Moon</title>
-    <desc lang="es">Usagi Tsukino es una estudiante ordinaria cuya vida cambia por completo al descubrir que es la reencarnación de una legendaria guerrera. Junto a las demás Sailor Guardians, defenderá a la Tierra y al universo de las fuerzas de la oscuridad.</desc>
-  </programme>
-  <programme start="20261225020000 -0300" stop="20261225023000 -0300" channel="mitv.ar">
-    <title lang="es">Caricaturas Clasicas</title>
-    <desc lang="es">Una cuidada selección con los cortometrajes inolvidables que marcaron la época dorada de la animación. Disfruta de la persecución constante, el humor slapstick y las locuras inolvidables de tus personajes favoritos de la infancia.</desc>
-  </programme>
-  <programme start="20261225023000 -0300" stop="20261225030000 -0300" channel="mitv.ar">
-    <title lang="es">Heidi</title>
-    <desc lang="es">Descubre las aventuras de Heidi, una niña encantadora que vive en las montañas con su abuelo y donde compartirá su amor por la naturaleza con sus amigos Pedro, Clara y su perro Niebla. Serie inspirada en el libro homónimo de la escritora suiza Johanna Spyri.</desc>
-  </programme>
-  <programme start="20261225030000 -0300" stop="20261225033000 -0300" channel="mitv.ar">
-    <title lang="es">Full House</title>
-    <desc lang="es">Tras la trágica pérdida de su esposa, el presentador de noticias Danny Tanner recluta a su cuñado roquero Jesse y a su mejor amigo comediante Joey para ayudarlo a criar a sus tres dinámicas hijas: DJ, Stephanie y la pequeña Michelle.</desc>
-  </programme>
-  <programme start="20261225033000 -0300" stop="20261225050000 -0300" channel="mitv.ar">
-    <title lang="es">El Virginiano</title>
-    <desc lang="es">&quot;Trampas&quot; es un vaquero que lidera una banda de ladrones de ganado. El Virginiano se enfrenta a un dilema cuando descubre que su mejor amigo pertenece a esa banda.</desc>
-  </programme>
-  <programme start="20261225050000 -0300" stop="20261225053000 -0300" channel="mitv.ar">
-    <title lang="es">El Chavo El 8</title>
-    <desc lang="es">Las disparatadas vivencias de un niño huérfano que vive dentro de un barril y desata toda clase de enredos, malentendidos y momentos cómicos junto a Don Ramón, Quico, La Chilindrina y los peculiares habitantes de la vecindad.</desc>
-  </programme>
-  <programme start="20261225053000 -0300" stop="20261225060000 -0300" channel="mitv.ar">
-    <title lang="es">El Agente 86</title>
-    <desc lang="es">Maxwell Smart, ahora jefe de Control, tiene que lidiar con su propio y torpe agente secreto: su hijo Zach.</desc>
-  </programme>
-  <programme start="20261225060000 -0300" stop="20261225070000 -0300" channel="mitv.ar">
-    <title lang="es">Babylon 5</title>
-    <desc lang="es">En una colosal estación espacial de cinco millas de largo diseñada como territorio neutral, diplomáticos humanos y alienígenas intentan mantener una frágil paz galáctica mientras oscuras conspiraciones amenazan con desatar la guerra.</desc>
-  </programme>
-  <programme start="20261225070000 -0300" stop="20261225080000 -0300" channel="mitv.ar">
-    <title lang="es">La Mujer Bionica</title>
-    <desc lang="es">Tras sufrir un trágico accidente de paracaidismo, la tenista Jaime Sommers es reconstruida con implantes cibernéticos que le otorgan fuerza, velocidad y un oído sobrehumanos, los cuales usa para trabajar como agente secreta.</desc>
-  </programme>
-  <programme start="20261225080000 -0300" stop="20261225090000 -0300" channel="mitv.ar">
-    <title lang="es">El Monk</title>
-    <desc lang="es">Adrian Monk es un brillante detective privado de San Francisco cuya agudeza inductiva es impecable, pero debe lidiar constantemente con su trastorno obsesivo-compulsivo y fobias para resolver los crímenes más intrincados.</desc>
-  </programme>
-  <programme start="20261225090000 -0300" stop="20261225100000 -0300" channel="mitv.ar">
-    <title lang="es">El Septimo Cielo</title>
-    <desc lang="es">El reverendo Eric Camden y su esposa Annie guían a sus siete hijos a través de las complejidades del crecimiento, la fe, las tentaciones de la adolescencia y los dilemas morales del día a día en una conmovedora historia familiar.</desc>
-  </programme>
-  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="mitv.ar">
-    <title lang="es">Daniel Boome</title>
-  </programme>
-  <programme start="20261225110000 -0300" stop="20261225113000 -0300" channel="mitv.ar">
-    <title lang="es">Mi Esposa Y Ninos</title>
-  </programme>
-  <programme start="20261225113000 -0300" stop="20261225120000 -0300" channel="mitv.ar">
-    <title lang="es">Hechizada</title>
-    <desc lang="es">Darrin Stephens es un joven publicista que se enamora de Samantha, una bella y dulce joven. Samantha y Darrin se casan, pero durante su luna de miel ella le confiesa que es una bruja, y desde ese momento pasan extrañas y divertidas situaciones a causa de sus poderes. Para empeorar las cosas, la madre de Samantha, Endora, desaprueba rotundamente el hecho de que su hija esté casada con un mortal, y para expresar su disgusto le hace la vida imposible a Darrin, quien a su vez le tiene prohibido a Samantha hacer uso de la brujería en su vida cotidiana. A esto se suma su vecina, Gladys Kravitz, quien a menudo se da cuenta de los hechizos que Samantha y Endora realizan, pero cuyo esposo, Abner, tras escuchar acerca de dichas situaciones, atribuye simplemente a la imaginación de Gladys.</desc>
-  </programme>
-  <programme start="20261225120000 -0300" stop="20261225130000 -0300" channel="mitv.ar">
-    <title lang="es">Viaje Al Fondo Del Mar</title>
-    <desc lang="es">El submarino nuclear Seaview explora las profundidades del océano bajo el mando del almirante Nelson y el capitán Crane, enfrentando no solo amenazas marinas y espías internacionales, sino también misteriosas criaturas.</desc>
-  </programme>
-  <programme start="20261225130000 -0300" stop="20261225133000 -0300" channel="mitv.ar">
-    <title lang="es">Scooby Do</title>
-    <desc lang="es">A bordo de la Máquina del Misterio, Fred, Daphne, Velma, Shaggy y el asustadizo perro Scooby-Doo recorren el país investigando apariciones sobrenaturales para desenmascarar a los villanos reales que se esconden tras las máscaras.</desc>
-  </programme>
-  <programme start="20261225133000 -0300" stop="20261225140000 -0300" channel="mitv.ar">
-    <title lang="es">Sailor Moon</title>
-    <desc lang="es">Usagi Tsukino es una estudiante ordinaria cuya vida cambia por completo al descubrir que es la reencarnación de una legendaria guerrera. Junto a las demás Sailor Guardians, defenderá a la Tierra y al universo de las fuerzas de la oscuridad.</desc>
-  </programme>
-  <programme start="20261225140000 -0300" stop="20261225150000 -0300" channel="mitv.ar">
-    <title lang="es">Caricaturas Clasicas</title>
-    <desc lang="es">Una cuidada selección con los cortometrajes inolvidables que marcaron la época dorada de la animación. Disfruta de la persecución constante, el humor slapstick y las locuras inolvidables de tus personajes favoritos de la infancia.</desc>
-  </programme>
-  <programme start="20261225150000 -0300" stop="20261225153000 -0300" channel="mitv.ar">
-    <title lang="es">Heidi</title>
-    <desc lang="es">Descubre las aventuras de Heidi, una niña encantadora que vive en las montañas con su abuelo y donde compartirá su amor por la naturaleza con sus amigos Pedro, Clara y su perro Niebla. Serie inspirada en el libro homónimo de la escritora suiza Johanna Spyri.</desc>
-  </programme>
-  <programme start="20261225153000 -0300" stop="20261225160000 -0300" channel="mitv.ar">
-    <title lang="es">La Tribu Brady</title>
-  </programme>
-  <programme start="20261225160000 -0300" stop="20261225170000 -0300" channel="mitv.ar">
+  <programme start="20261224190000 -0300" stop="20261224200000 -0300" channel="mitv.ar">
     <title lang="es">Tierra De Gigantes</title>
     <desc lang="es">Tras atravesar una tormenta espacial, la nave Spindrift realiza un aterrizaje forzoso en un planeta idéntico a la Tierra, pero donde todo tiene doce veces su tamaño normal y sus habitantes consideran a los viajeros como fugitivos.</desc>
   </programme>
-  <programme start="20261225170000 -0300" stop="20261225183000 -0300" channel="mitv.ar">
+  <programme start="20261224200000 -0300" stop="20261224213000 -0300" channel="mitv.ar">
     <title lang="es">El Virginiano</title>
     <desc lang="es">&quot;Trampas&quot; es un vaquero que lidera una banda de ladrones de ganado. El Virginiano se enfrenta a un dilema cuando descubre que su mejor amigo pertenece a esa banda.</desc>
   </programme>
-  <programme start="20261225183000 -0300" stop="20261225190000 -0300" channel="mitv.ar">
+  <programme start="20261224213000 -0300" stop="20261224220000 -0300" channel="mitv.ar">
     <title lang="es">El Chavo Del 8</title>
     <desc lang="es">Las disparatadas vivencias de un niño huérfano que vive dentro de un barril y desata toda clase de enredos, malentendidos y momentos cómicos junto a Don Ramón, Quico, La Chilindrina y los peculiares habitantes de la vecindad.</desc>
   </programme>
-  <programme start="20261225190000 -0300" stop="20261225193000 -0300" channel="mitv.ar">
+  <programme start="20261224220000 -0300" stop="20261224223000 -0300" channel="mitv.ar">
     <title lang="es">El Agente 86</title>
     <desc lang="es">Maxwell Smart, ahora jefe de Control, tiene que lidiar con su propio y torpe agente secreto: su hijo Zach.</desc>
   </programme>
-  <programme start="20261225193000 -0300" stop="20261225203000 -0300" channel="mitv.ar">
+  <programme start="20261224223000 -0300" stop="20261224233000 -0300" channel="mitv.ar">
     <title lang="es">Babylon 5</title>
     <desc lang="es">En una colosal estación espacial de cinco millas de largo diseñada como territorio neutral, diplomáticos humanos y alienígenas intentan mantener una frágil paz galáctica mientras oscuras conspiraciones amenazan con desatar la guerra.</desc>
   </programme>
-  <programme start="20261225203000 -0300" stop="20261225213000 -0300" channel="mitv.ar">
+  <programme start="20261224233000 -0300" stop="20261225003000 -0300" channel="mitv.ar">
     <title lang="es">La Mujer Bionica ( Documentales Lunes)</title>
     <desc lang="es">Tras sufrir un trágico accidente de paracaidismo, la tenista Jaime Sommers es reconstruida con implantes cibernéticos que le otorgan fuerza, velocidad y un oído sobrehumanos, los cuales usa para trabajar como agente secreta.</desc>
   </programme>
-  <programme start="20261225213000 -0300" stop="20261225223000 -0300" channel="mitv.ar">
+  <programme start="20261225003000 -0300" stop="20261225013000 -0300" channel="mitv.ar">
     <title lang="es">El Monk</title>
     <desc lang="es">Adrian Monk es un brillante detective privado de San Francisco cuya agudeza inductiva es impecable, pero debe lidiar constantemente con su trastorno obsesivo-compulsivo y fobias para resolver los crímenes más intrincados.</desc>
   </programme>
-  <programme start="20261225223000 -0300" stop="20261225233000 -0300" channel="mitv.ar">
+  <programme start="20261225013000 -0300" stop="20261225023000 -0300" channel="mitv.ar">
     <title lang="es">Daniel Boome</title>
   </programme>
-  <programme start="20261225233000 -0300" stop="20261226001000 -0300" channel="mitv.ar">
+  <programme start="20261225023000 -0300" stop="20261225031000 -0300" channel="mitv.ar">
     <title lang="es">El Septimo Cielo De Lunes A Jueves</title>
     <desc lang="es">El reverendo Eric Camden y su esposa Annie guían a sus siete hijos a través de las complejidades del crecimiento, la fe, las tentaciones de la adolescencia y los dilemas morales del día a día en una conmovedora historia familiar.</desc>
   </programme>
-  <programme start="20261226010000 -0300" stop="20261226013000 -0300" channel="mitv.ar">
-    <title lang="es">Caricaturas Clasica</title>
+  <programme start="20261225031000 -0300" stop="20261225040000 -0300" channel="mitv.ar">
+    <title lang="es">Documentales ( Dependiendo De Cine Estelar Los Viernes)</title>
+    <desc lang="es">La pantalla se ilumina con grandes producciones cinematográficas, éxitos de taquilla y memorables historias de acción, suspenso y romance protagonizadas por las estrellas más icónicas de la industria.</desc>
+  </programme>
+  <programme start="20261225040000 -0300" stop="20261225043000 -0300" channel="mitv.ar">
+    <title lang="es">Scooby Do</title>
+    <desc lang="es">A bordo de la Máquina del Misterio, Fred, Daphne, Velma, Shaggy y el asustadizo perro Scooby-Doo recorren el país investigando apariciones sobrenaturales para desenmascarar a los villanos reales que se esconden tras las máscaras.</desc>
+  </programme>
+  <programme start="20261225043000 -0300" stop="20261225050000 -0300" channel="mitv.ar">
+    <title lang="es">Sailor Moon</title>
+    <desc lang="es">Usagi Tsukino es una estudiante ordinaria cuya vida cambia por completo al descubrir que es la reencarnación de una legendaria guerrera. Junto a las demás Sailor Guardians, defenderá a la Tierra y al universo de las fuerzas de la oscuridad.</desc>
+  </programme>
+  <programme start="20261225050000 -0300" stop="20261225053000 -0300" channel="mitv.ar">
+    <title lang="es">Caricaturas Clasicas</title>
     <desc lang="es">Una cuidada selección con los cortometrajes inolvidables que marcaron la época dorada de la animación. Disfruta de la persecución constante, el humor slapstick y las locuras inolvidables de tus personajes favoritos de la infancia.</desc>
   </programme>
-  <programme start="20261226013000 -0300" stop="20261226023000 -0300" channel="mitv.ar">
-    <title lang="es">Los Angeles De Charlie</title>
-    <desc lang="es">Sabrina, Jill y Kelly son tres audaces e inteligentes exoficiales de policía contratadas por la agencia privada del misterioso millonario Charles Townsend para resolver peligrosos casos encubiertos.</desc>
+  <programme start="20261225053000 -0300" stop="20261225060000 -0300" channel="mitv.ar">
+    <title lang="es">Heidi</title>
+    <desc lang="es">Descubre las aventuras de Heidi, una niña encantadora que vive en las montañas con su abuelo y donde compartirá su amor por la naturaleza con sus amigos Pedro, Clara y su perro Niebla. Serie inspirada en el libro homónimo de la escritora suiza Johanna Spyri.</desc>
   </programme>
-  <programme start="20261226023000 -0300" stop="20261226033000 -0300" channel="mitv.ar">
-    <title lang="es">Jim West</title>
-    <desc lang="es">En el intrépido Viejo Oeste, los agentes secretos Jim West y Artemus Gordon utilizan un tren blindado de alta tecnología y disfraces para detener a malévolos villanos que amenazan la seguridad de la nación.</desc>
+  <programme start="20261225060000 -0300" stop="20261225063000 -0300" channel="mitv.ar">
+    <title lang="es">Full House</title>
+    <desc lang="es">Tras la trágica pérdida de su esposa, el presentador de noticias Danny Tanner recluta a su cuñado roquero Jesse y a su mejor amigo comediante Joey para ayudarlo a criar a sus tres dinámicas hijas: DJ, Stephanie y la pequeña Michelle.</desc>
   </programme>
-  <programme start="20261226033000 -0300" stop="20261226053000 -0300" channel="mitv.ar">
-    <title lang="es">Cine Clasico ( Este Espacio Puede Variar Toda La Programacion)</title>
-    <desc lang="es">Un recorrido por las joyas doradas del séptimo arte. Obras maestras, dramas intensos y comedias inolvidables que definieron la historia del cine mundial y cautivaron a generaciones enteras.</desc>
+  <programme start="20261225063000 -0300" stop="20261225080000 -0300" channel="mitv.ar">
+    <title lang="es">El Virginiano</title>
+    <desc lang="es">&quot;Trampas&quot; es un vaquero que lidera una banda de ladrones de ganado. El Virginiano se enfrenta a un dilema cuando descubre que su mejor amigo pertenece a esa banda.</desc>
   </programme>
-  <programme start="20261226053000 -0300" stop="20261226063000 -0300" channel="mitv.ar">
-    <title lang="es">La Casa De La Pradera</title>
-    <desc lang="es">A finales del siglo XIX, la abnegada familia Ingalls lucha por salir adelante en la frontera estadounidense, viviendo momentos de amor, superación, fe y solidaridad comunitaria en el pintoresco poblado de Walnut Grove.</desc>
+  <programme start="20261225080000 -0300" stop="20261225083000 -0300" channel="mitv.ar">
+    <title lang="es">El Chavo El 8</title>
+    <desc lang="es">Las disparatadas vivencias de un niño huérfano que vive dentro de un barril y desata toda clase de enredos, malentendidos y momentos cómicos junto a Don Ramón, Quico, La Chilindrina y los peculiares habitantes de la vecindad.</desc>
   </programme>
-  <programme start="20261226063000 -0300" stop="20261226073000 -0300" channel="mitv.ar">
-    <title lang="es">El Senor De Las Bestias</title>
-    <desc lang="es">Dotado con la capacidad única de comunicarse telepáticamente con los animales y apoyado por una pantera, un hurón y un águila, el guerrero Dar recorre tierras fantásticas combatiendo las fuerzas del mal.</desc>
+  <programme start="20261225083000 -0300" stop="20261225090000 -0300" channel="mitv.ar">
+    <title lang="es">El Agente 86</title>
+    <desc lang="es">Maxwell Smart, ahora jefe de Control, tiene que lidiar con su propio y torpe agente secreto: su hijo Zach.</desc>
   </programme>
-  <programme start="20261226073000 -0300" stop="20261226083000 -0300" channel="mitv.ar">
+  <programme start="20261225090000 -0300" stop="20261225100000 -0300" channel="mitv.ar">
+    <title lang="es">Babylon 5</title>
+    <desc lang="es">En una colosal estación espacial de cinco millas de largo diseñada como territorio neutral, diplomáticos humanos y alienígenas intentan mantener una frágil paz galáctica mientras oscuras conspiraciones amenazan con desatar la guerra.</desc>
+  </programme>
+  <programme start="20261225100000 -0300" stop="20261225110000 -0300" channel="mitv.ar">
+    <title lang="es">La Mujer Bionica</title>
+    <desc lang="es">Tras sufrir un trágico accidente de paracaidismo, la tenista Jaime Sommers es reconstruida con implantes cibernéticos que le otorgan fuerza, velocidad y un oído sobrehumanos, los cuales usa para trabajar como agente secreta.</desc>
+  </programme>
+  <programme start="20261225110000 -0300" stop="20261225120000 -0300" channel="mitv.ar">
+    <title lang="es">El Monk</title>
+    <desc lang="es">Adrian Monk es un brillante detective privado de San Francisco cuya agudeza inductiva es impecable, pero debe lidiar constantemente con su trastorno obsesivo-compulsivo y fobias para resolver los crímenes más intrincados.</desc>
+  </programme>
+  <programme start="20261225120000 -0300" stop="20261225130000 -0300" channel="mitv.ar">
+    <title lang="es">El Septimo Cielo</title>
+    <desc lang="es">El reverendo Eric Camden y su esposa Annie guían a sus siete hijos a través de las complejidades del crecimiento, la fe, las tentaciones de la adolescencia y los dilemas morales del día a día en una conmovedora historia familiar.</desc>
+  </programme>
+  <programme start="20261225130000 -0300" stop="20261225140000 -0300" channel="mitv.ar">
+    <title lang="es">Daniel Boome</title>
+  </programme>
+  <programme start="20261225140000 -0300" stop="20261225143000 -0300" channel="mitv.ar">
+    <title lang="es">Mi Esposa Y Ninos</title>
+  </programme>
+  <programme start="20261225143000 -0300" stop="20261225150000 -0300" channel="mitv.ar">
+    <title lang="es">Hechizada</title>
+    <desc lang="es">Darrin Stephens es un joven publicista que se enamora de Samantha, una bella y dulce joven. Samantha y Darrin se casan, pero durante su luna de miel ella le confiesa que es una bruja, y desde ese momento pasan extrañas y divertidas situaciones a causa de sus poderes. Para empeorar las cosas, la madre de Samantha, Endora, desaprueba rotundamente el hecho de que su hija esté casada con un mortal, y para expresar su disgusto le hace la vida imposible a Darrin, quien a su vez le tiene prohibido a Samantha hacer uso de la brujería en su vida cotidiana. A esto se suma su vecina, Gladys Kravitz, quien a menudo se da cuenta de los hechizos que Samantha y Endora realizan, pero cuyo esposo, Abner, tras escuchar acerca de dichas situaciones, atribuye simplemente a la imaginación de Gladys.</desc>
+  </programme>
+  <programme start="20261225150000 -0300" stop="20261225160000 -0300" channel="mitv.ar">
+    <title lang="es">Viaje Al Fondo Del Mar</title>
+    <desc lang="es">El submarino nuclear Seaview explora las profundidades del océano bajo el mando del almirante Nelson y el capitán Crane, enfrentando no solo amenazas marinas y espías internacionales, sino también misteriosas criaturas.</desc>
+  </programme>
+  <programme start="20261225160000 -0300" stop="20261225163000 -0300" channel="mitv.ar">
+    <title lang="es">Scooby Do</title>
+    <desc lang="es">A bordo de la Máquina del Misterio, Fred, Daphne, Velma, Shaggy y el asustadizo perro Scooby-Doo recorren el país investigando apariciones sobrenaturales para desenmascarar a los villanos reales que se esconden tras las máscaras.</desc>
+  </programme>
+  <programme start="20261225163000 -0300" stop="20261225170000 -0300" channel="mitv.ar">
+    <title lang="es">Sailor Moon</title>
+    <desc lang="es">Usagi Tsukino es una estudiante ordinaria cuya vida cambia por completo al descubrir que es la reencarnación de una legendaria guerrera. Junto a las demás Sailor Guardians, defenderá a la Tierra y al universo de las fuerzas de la oscuridad.</desc>
+  </programme>
+  <programme start="20261225170000 -0300" stop="20261225180000 -0300" channel="mitv.ar">
+    <title lang="es">Caricaturas Clasicas</title>
+    <desc lang="es">Una cuidada selección con los cortometrajes inolvidables que marcaron la época dorada de la animación. Disfruta de la persecución constante, el humor slapstick y las locuras inolvidables de tus personajes favoritos de la infancia.</desc>
+  </programme>
+  <programme start="20261225180000 -0300" stop="20261225183000 -0300" channel="mitv.ar">
+    <title lang="es">Heidi</title>
+    <desc lang="es">Descubre las aventuras de Heidi, una niña encantadora que vive en las montañas con su abuelo y donde compartirá su amor por la naturaleza con sus amigos Pedro, Clara y su perro Niebla. Serie inspirada en el libro homónimo de la escritora suiza Johanna Spyri.</desc>
+  </programme>
+  <programme start="20261225183000 -0300" stop="20261225190000 -0300" channel="mitv.ar">
+    <title lang="es">La Tribu Brady</title>
+  </programme>
+  <programme start="20261225190000 -0300" stop="20261225200000 -0300" channel="mitv.ar">
+    <title lang="es">Tierra De Gigantes</title>
+    <desc lang="es">Tras atravesar una tormenta espacial, la nave Spindrift realiza un aterrizaje forzoso en un planeta idéntico a la Tierra, pero donde todo tiene doce veces su tamaño normal y sus habitantes consideran a los viajeros como fugitivos.</desc>
+  </programme>
+  <programme start="20261225200000 -0300" stop="20261225213000 -0300" channel="mitv.ar">
+    <title lang="es">El Virginiano</title>
+    <desc lang="es">&quot;Trampas&quot; es un vaquero que lidera una banda de ladrones de ganado. El Virginiano se enfrenta a un dilema cuando descubre que su mejor amigo pertenece a esa banda.</desc>
+  </programme>
+  <programme start="20261225213000 -0300" stop="20261225220000 -0300" channel="mitv.ar">
+    <title lang="es">El Chavo Del 8</title>
+    <desc lang="es">Las disparatadas vivencias de un niño huérfano que vive dentro de un barril y desata toda clase de enredos, malentendidos y momentos cómicos junto a Don Ramón, Quico, La Chilindrina y los peculiares habitantes de la vecindad.</desc>
+  </programme>
+  <programme start="20261225220000 -0300" stop="20261225223000 -0300" channel="mitv.ar">
+    <title lang="es">El Agente 86</title>
+    <desc lang="es">Maxwell Smart, ahora jefe de Control, tiene que lidiar con su propio y torpe agente secreto: su hijo Zach.</desc>
+  </programme>
+  <programme start="20261225223000 -0300" stop="20261225233000 -0300" channel="mitv.ar">
+    <title lang="es">Babylon 5</title>
+    <desc lang="es">En una colosal estación espacial de cinco millas de largo diseñada como territorio neutral, diplomáticos humanos y alienígenas intentan mantener una frágil paz galáctica mientras oscuras conspiraciones amenazan con desatar la guerra.</desc>
+  </programme>
+  <programme start="20261225233000 -0300" stop="20261226003000 -0300" channel="mitv.ar">
+    <title lang="es">La Mujer Bionica ( Documentales Lunes)</title>
+    <desc lang="es">Tras sufrir un trágico accidente de paracaidismo, la tenista Jaime Sommers es reconstruida con implantes cibernéticos que le otorgan fuerza, velocidad y un oído sobrehumanos, los cuales usa para trabajar como agente secreta.</desc>
+  </programme>
+  <programme start="20261226003000 -0300" stop="20261226013000 -0300" channel="mitv.ar">
     <title lang="es">Mision Imposible</title>
     <desc lang="es">Jim Phelps encabeza al equipo IMF, un grupo de élite especializado en infiltraciones, ingeniería de engaño y tecnología avanzada diseñado para desarticular amenazas internacionales que nadie más puede detener.</desc>
   </programme>
-  <programme start="20261226083000 -0300" stop="20261226093000 -0300" channel="mitv.ar">
-    <title lang="es">Perdidos En El Espacio</title>
-    <desc lang="es">Rumbo al sistema Alfa Centauri, la nave de la familia Robinson es saboteada por el malicioso Dr. Smith, dejándolos a la deriva en un universo desconocido donde deberán sobrevivir a extraños mundos alienígenas.</desc>
-  </programme>
-  <programme start="20261226093000 -0300" stop="20261226103000 -0300" channel="mitv.ar">
-    <title lang="es">El Auto Fantastico</title>
-    <desc lang="es">El detective dado por muerto Michael Knight recibe una nueva identidad para combatir a los criminales fuera del alcance de la ley, respaldado por K.I.T.T., un prototipo de automóvil deportivo dotado de inteligencia artificial.</desc>
-  </programme>
-  <programme start="20261226103000 -0300" stop="20261226113000 -0300" channel="mitv.ar">
-    <title lang="es">El Crucero Del Amor</title>
-    <desc lang="es">A bordo del lujoso trasatlántico Pacific Princess, pasajeros de todas las edades se embarcan en viajes llenos de enredos románticos y comedia, guiados por la carismática tripulación liderada por el Capitán Stubing.</desc>
-  </programme>
-  <programme start="20261226113000 -0300" stop="20261226120000 -0300" channel="mitv.ar">
-    <title lang="es">Mr.Ed</title>
-  </programme>
-  <programme start="20261226120000 -0300" stop="20261226123000 -0300" channel="mitv.ar">
-    <title lang="es">La Novicia Rebelde</title>
-    <desc lang="es">Maria, una alegre y libre postulante a monja, es enviada a la mansión del estricto capitán Von Trapp para ser la institutriz de sus siete hijos, devolviendo la música, las risas y el amor al hogar familiar.</desc>
-  </programme>
-  <programme start="20261226123000 -0300" stop="20261226133000 -0300" channel="mitv.ar">
-    <title lang="es">Odisea Burbujas</title>
-    <desc lang="es">El sabio Profesor Memelovsky, junto a Patas Verdes, Mimoso Ratón, Mafafa Musguito y Pistachón Zig-Zag, viajan por el tiempo y el espacio aprendiendo ciencia y desbaratando los mugrosos planes del Ecoloco.</desc>
-  </programme>
-  <programme start="20261226133000 -0300" stop="20261226143000 -0300" channel="mitv.ar">
-    <title lang="es">Caravana</title>
-    <desc lang="es">Una extensa fila de carretas encabezada por el mayor Adams emprende una peligrosa travesía desde Misuri hasta California, enfrentando terrenos hostiles, desastres naturales y dramas personales entre los viajeros.</desc>
-  </programme>
-  <programme start="20261226143000 -0300" stop="20261226150000 -0300" channel="mitv.ar">
-    <title lang="es">Mi Bella Genio</title>
-    <desc lang="es">Tras estrellarse en una isla desierta, el astronauta Tony Nelson encuentra una botella mística que alberga a Jeannie, una hermosa y juguetona genio que insiste en concederle todos sus deseos con inesperados resultados.</desc>
-  </programme>
-  <programme start="20261226150000 -0300" stop="20261226160000 -0300" channel="mitv.ar">
-    <title lang="es">Los Angeles De Charlie</title>
-    <desc lang="es">Sabrina, Jill y Kelly son tres audaces e inteligentes exoficiales de policía contratadas por la agencia privada del misterioso millonario Charles Townsend para resolver peligrosos casos encubiertos.</desc>
-  </programme>
-  <programme start="20261226160000 -0300" stop="20261226170000 -0300" channel="mitv.ar">
-    <title lang="es">Jim West</title>
-    <desc lang="es">En el intrépido Viejo Oeste, los agentes secretos Jim West y Artemus Gordon utilizan un tren blindado de alta tecnología y disfraces para detener a malévolos villanos que amenazan la seguridad de la nación.</desc>
-  </programme>
-  <programme start="20261226170000 -0300" stop="20261226190000 -0300" channel="mitv.ar">
-    <title lang="es">Cine Clasico ( Este Espacio Puede Variar Toda La Programacion)</title>
-    <desc lang="es">Un recorrido por las joyas doradas del séptimo arte. Obras maestras, dramas intensos y comedias inolvidables que definieron la historia del cine mundial y cautivaron a generaciones enteras.</desc>
-  </programme>
-  <programme start="20261226190000 -0300" stop="20261226200000 -0300" channel="mitv.ar">
-    <title lang="es">La Casa De La Pradera</title>
-    <desc lang="es">A finales del siglo XIX, la abnegada familia Ingalls lucha por salir adelante en la frontera estadounidense, viviendo momentos de amor, superación, fe y solidaridad comunitaria en el pintoresco poblado de Walnut Grove.</desc>
-  </programme>
-  <programme start="20261226200000 -0300" stop="20261226203000 -0300" channel="mitv.ar">
-    <title lang="es">El Chapulin Colorado</title>
-    <desc lang="es">Con su Chipote Chillón y las Pastillas de Chiquitolina, este héroe de corazón puro pero sumamente torpe acude al rescate de quienes lo necesitan, superando sus propios miedos con un humor inolvidable.</desc>
-  </programme>
-  <programme start="20261226203000 -0300" stop="20261226213000 -0300" channel="mitv.ar">
-    <title lang="es">El Senor De Las Bestias</title>
-    <desc lang="es">Dotado con la capacidad única de comunicarse telepáticamente con los animales y apoyado por una pantera, un hurón y un águila, el guerrero Dar recorre tierras fantásticas combatiendo las fuerzas del mal.</desc>
-  </programme>
-  <programme start="20261226213000 -0300" stop="20261226223000 -0300" channel="mitv.ar">
-    <title lang="es">Mision Imposible</title>
-    <desc lang="es">Jim Phelps encabeza al equipo IMF, un grupo de élite especializado en infiltraciones, ingeniería de engaño y tecnología avanzada diseñado para desarticular amenazas internacionales que nadie más puede detener.</desc>
-  </programme>
-  <programme start="20261226223000 -0300" stop="20261227010000 -0300" channel="mitv.ar">
+  <programme start="20261226013000 -0300" stop="20261226040000 -0300" channel="mitv.ar">
     <title lang="es">Cine Estelar</title>
     <desc lang="es">La pantalla se ilumina con grandes producciones cinematográficas, éxitos de taquilla y memorables historias de acción, suspenso y romance protagonizadas por las estrellas más icónicas de la industria.</desc>
   </programme>
-  <programme start="20261227010000 -0300" stop="20261227013000 -0300" channel="mitv.ar">
+  <programme start="20261226040000 -0300" stop="20261226043000 -0300" channel="mitv.ar">
     <title lang="es">Caricaturas Clasica</title>
     <desc lang="es">Una cuidada selección con los cortometrajes inolvidables que marcaron la época dorada de la animación. Disfruta de la persecución constante, el humor slapstick y las locuras inolvidables de tus personajes favoritos de la infancia.</desc>
   </programme>
-  <programme start="20261227013000 -0300" stop="20261227023000 -0300" channel="mitv.ar">
+  <programme start="20261226043000 -0300" stop="20261226053000 -0300" channel="mitv.ar">
     <title lang="es">Los Angeles De Charlie</title>
     <desc lang="es">Sabrina, Jill y Kelly son tres audaces e inteligentes exoficiales de policía contratadas por la agencia privada del misterioso millonario Charles Townsend para resolver peligrosos casos encubiertos.</desc>
+  </programme>
+  <programme start="20261226053000 -0300" stop="20261226063000 -0300" channel="mitv.ar">
+    <title lang="es">Jim West</title>
+    <desc lang="es">En el intrépido Viejo Oeste, los agentes secretos Jim West y Artemus Gordon utilizan un tren blindado de alta tecnología y disfraces para detener a malévolos villanos que amenazan la seguridad de la nación.</desc>
+  </programme>
+  <programme start="20261226063000 -0300" stop="20261226083000 -0300" channel="mitv.ar">
+    <title lang="es">Cine Clasico ( Este Espacio Puede Variar Toda La Programacion)</title>
+    <desc lang="es">Un recorrido por las joyas doradas del séptimo arte. Obras maestras, dramas intensos y comedias inolvidables que definieron la historia del cine mundial y cautivaron a generaciones enteras.</desc>
+  </programme>
+  <programme start="20261226083000 -0300" stop="20261226093000 -0300" channel="mitv.ar">
+    <title lang="es">La Casa De La Pradera</title>
+    <desc lang="es">A finales del siglo XIX, la abnegada familia Ingalls lucha por salir adelante en la frontera estadounidense, viviendo momentos de amor, superación, fe y solidaridad comunitaria en el pintoresco poblado de Walnut Grove.</desc>
+  </programme>
+  <programme start="20261226093000 -0300" stop="20261226103000 -0300" channel="mitv.ar">
+    <title lang="es">El Senor De Las Bestias</title>
+    <desc lang="es">Dotado con la capacidad única de comunicarse telepáticamente con los animales y apoyado por una pantera, un hurón y un águila, el guerrero Dar recorre tierras fantásticas combatiendo las fuerzas del mal.</desc>
+  </programme>
+  <programme start="20261226103000 -0300" stop="20261226113000 -0300" channel="mitv.ar">
+    <title lang="es">Mision Imposible</title>
+    <desc lang="es">Jim Phelps encabeza al equipo IMF, un grupo de élite especializado en infiltraciones, ingeniería de engaño y tecnología avanzada diseñado para desarticular amenazas internacionales que nadie más puede detener.</desc>
+  </programme>
+  <programme start="20261226113000 -0300" stop="20261226123000 -0300" channel="mitv.ar">
+    <title lang="es">Perdidos En El Espacio</title>
+    <desc lang="es">Rumbo al sistema Alfa Centauri, la nave de la familia Robinson es saboteada por el malicioso Dr. Smith, dejándolos a la deriva en un universo desconocido donde deberán sobrevivir a extraños mundos alienígenas.</desc>
+  </programme>
+  <programme start="20261226123000 -0300" stop="20261226133000 -0300" channel="mitv.ar">
+    <title lang="es">El Auto Fantastico</title>
+    <desc lang="es">El detective dado por muerto Michael Knight recibe una nueva identidad para combatir a los criminales fuera del alcance de la ley, respaldado por K.I.T.T., un prototipo de automóvil deportivo dotado de inteligencia artificial.</desc>
+  </programme>
+  <programme start="20261226133000 -0300" stop="20261226143000 -0300" channel="mitv.ar">
+    <title lang="es">El Crucero Del Amor</title>
+    <desc lang="es">A bordo del lujoso trasatlántico Pacific Princess, pasajeros de todas las edades se embarcan en viajes llenos de enredos románticos y comedia, guiados por la carismática tripulación liderada por el Capitán Stubing.</desc>
+  </programme>
+  <programme start="20261226143000 -0300" stop="20261226150000 -0300" channel="mitv.ar">
+    <title lang="es">Mr.Ed</title>
+  </programme>
+  <programme start="20261226150000 -0300" stop="20261226153000 -0300" channel="mitv.ar">
+    <title lang="es">La Novicia Rebelde</title>
+    <desc lang="es">Maria, una alegre y libre postulante a monja, es enviada a la mansión del estricto capitán Von Trapp para ser la institutriz de sus siete hijos, devolviendo la música, las risas y el amor al hogar familiar.</desc>
+  </programme>
+  <programme start="20261226153000 -0300" stop="20261226163000 -0300" channel="mitv.ar">
+    <title lang="es">Odisea Burbujas</title>
+    <desc lang="es">El sabio Profesor Memelovsky, junto a Patas Verdes, Mimoso Ratón, Mafafa Musguito y Pistachón Zig-Zag, viajan por el tiempo y el espacio aprendiendo ciencia y desbaratando los mugrosos planes del Ecoloco.</desc>
+  </programme>
+  <programme start="20261226163000 -0300" stop="20261226173000 -0300" channel="mitv.ar">
+    <title lang="es">Caravana</title>
+    <desc lang="es">Una extensa fila de carretas encabezada por el mayor Adams emprende una peligrosa travesía desde Misuri hasta California, enfrentando terrenos hostiles, desastres naturales y dramas personales entre los viajeros.</desc>
+  </programme>
+  <programme start="20261226173000 -0300" stop="20261226180000 -0300" channel="mitv.ar">
+    <title lang="es">Mi Bella Genio</title>
+    <desc lang="es">Tras estrellarse en una isla desierta, el astronauta Tony Nelson encuentra una botella mística que alberga a Jeannie, una hermosa y juguetona genio que insiste en concederle todos sus deseos con inesperados resultados.</desc>
+  </programme>
+  <programme start="20261226180000 -0300" stop="20261226190000 -0300" channel="mitv.ar">
+    <title lang="es">Los Angeles De Charlie</title>
+    <desc lang="es">Sabrina, Jill y Kelly son tres audaces e inteligentes exoficiales de policía contratadas por la agencia privada del misterioso millonario Charles Townsend para resolver peligrosos casos encubiertos.</desc>
+  </programme>
+  <programme start="20261226190000 -0300" stop="20261226200000 -0300" channel="mitv.ar">
+    <title lang="es">Jim West</title>
+    <desc lang="es">En el intrépido Viejo Oeste, los agentes secretos Jim West y Artemus Gordon utilizan un tren blindado de alta tecnología y disfraces para detener a malévolos villanos que amenazan la seguridad de la nación.</desc>
+  </programme>
+  <programme start="20261226200000 -0300" stop="20261226220000 -0300" channel="mitv.ar">
+    <title lang="es">Cine Clasico ( Este Espacio Puede Variar Toda La Programacion)</title>
+    <desc lang="es">Un recorrido por las joyas doradas del séptimo arte. Obras maestras, dramas intensos y comedias inolvidables que definieron la historia del cine mundial y cautivaron a generaciones enteras.</desc>
+  </programme>
+  <programme start="20261226220000 -0300" stop="20261226230000 -0300" channel="mitv.ar">
+    <title lang="es">La Casa De La Pradera</title>
+    <desc lang="es">A finales del siglo XIX, la abnegada familia Ingalls lucha por salir adelante en la frontera estadounidense, viviendo momentos de amor, superación, fe y solidaridad comunitaria en el pintoresco poblado de Walnut Grove.</desc>
+  </programme>
+  <programme start="20261226230000 -0300" stop="20261226233000 -0300" channel="mitv.ar">
+    <title lang="es">El Chapulin Colorado</title>
+    <desc lang="es">Con su Chipote Chillón y las Pastillas de Chiquitolina, este héroe de corazón puro pero sumamente torpe acude al rescate de quienes lo necesitan, superando sus propios miedos con un humor inolvidable.</desc>
+  </programme>
+  <programme start="20261226233000 -0300" stop="20261227003000 -0300" channel="mitv.ar">
+    <title lang="es">El Senor De Las Bestias</title>
+    <desc lang="es">Dotado con la capacidad única de comunicarse telepáticamente con los animales y apoyado por una pantera, un hurón y un águila, el guerrero Dar recorre tierras fantásticas combatiendo las fuerzas del mal.</desc>
+  </programme>
+  <programme start="20261227003000 -0300" stop="20261227013000 -0300" channel="mitv.ar">
+    <title lang="es">Mision Imposible</title>
+    <desc lang="es">Jim Phelps encabeza al equipo IMF, un grupo de élite especializado en infiltraciones, ingeniería de engaño y tecnología avanzada diseñado para desarticular amenazas internacionales que nadie más puede detener.</desc>
+  </programme>
+  <programme start="20261227013000 -0300" stop="20261227040000 -0300" channel="mitv.ar">
+    <title lang="es">Cine Estelar</title>
+    <desc lang="es">La pantalla se ilumina con grandes producciones cinematográficas, éxitos de taquilla y memorables historias de acción, suspenso y romance protagonizadas por las estrellas más icónicas de la industria.</desc>
   </programme>
   <programme start="20261227000000 -0300" stop="20261227003000 -0300" channel="tlmas">
     <title lang="es">My Dress-Up Darling</title>
@@ -2196,9 +2193,9 @@
     <title lang="es">Sakura-sou no Pet na Kanojo</title>
     <desc lang="es">Sorata Kanda vive en el dormitorio Sakurasou para estudiantes problemáticos y debe cuidar de Mashiro Shiina, una brillante pintora sin habilidades cotidianas.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224192500 -0300" channel="retroblast">
-    <title lang="es">DBZ (Run A)</title>
-    <desc lang="es">Goku y los Guerreros Z protegen la Tierra de despiadados saiyajins, tiranos intergalácticos y androides en batallas de poder colosal.</desc>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="tlmas">
+    <title lang="es">3D Kanojo: Real Girl</title>
+    <desc lang="es">Hikaru Tsutsui es un otaku que prefiere las chicas 2D hasta que termina saliendo con Iroha Igarashi, una chica real e impactante.</desc>
   </programme>
   <programme start="20261224192500 -0300" stop="20261224195000 -0300" channel="retroblast">
     <title lang="es">One Piece</title>
@@ -2692,6 +2689,10 @@
     <title lang="es">Paranoia Agent</title>
     <desc lang="es">Un misterioso agresor en patines aterroriza Tokio mientras un grupo de detectives intenta desentrañar la verdad detrás de los ataques.</desc>
   </programme>
+  <programme start="20261227021500 -0300" stop="20261227024000 -0300" channel="retroblast">
+    <title lang="es">Cowboy Bebop</title>
+    <desc lang="es">Un grupo de cazadores de recompensas a bordo de la nave Bebop navega por el espacio enfrentando su oscuro pasado.</desc>
+  </programme>
   <programme start="20261224184800 -0300" stop="20261224195000 -0300" channel="cncity">
     <title lang="es">Cuento de Navidad de Mr Magoo</title>
   </programme>
@@ -2778,13 +2779,9 @@
     <title lang="es">Clone High</title>
     <desc lang="es">Clones genéticos de figuras históricas como Abraham Lincoln, Cleopatra y Gandhi asisten juntos a la escuela secundaria mientras atraviesan los dramas típicos de la adolescencia.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="janimotion">
-    <title lang="es">Programa</title>
-    <desc lang="es">Al aire. Neon Genesis Evangelion Horario 19:00 – 19:30 Episodio Ep. 16 — Al borde de la muerte y después… Sinopsis En batalla, la sombra expansiva de un Ángel envuelve a Shinji y la Unidad 01. Mientras NERV teme haberlos perdido a ambos, Shinji vive una extraña experiencia. Clasificación y géneros 16+ Acción Drama Mecha</desc>
-  </programme>
   <programme start="20261224193000 -0300" stop="20261224200000 -0300" channel="janimotion">
     <title lang="es">Programa</title>
-    <desc lang="es">Saber Marionette J Horario 19:30 – 20:00 Episodio Ep. 19 — ¡Tigresa! ¡Hasta el fin del amor y más allá...! Sinopsis Expulsadas de Gartland, las muñecas Sable, lideradas por Tigresa, desafían a Lima, Cereza y Zarzamora a una pelea final. Lima se va llorando al oír que Tigresa moriría por Fausto, y Otaru sale a buscarla. Clasificación y géneros Acción Aventura Comedia Descargar .ics</desc>
+    <desc lang="es">Al aire. Saber Marionette J Horario 19:30 – 20:00 Episodio Ep. 19 — ¡Tigresa! ¡Hasta el fin del amor y más allá...! Sinopsis Expulsadas de Gartland, las muñecas Sable, lideradas por Tigresa, desafían a Lima, Cereza y Zarzamora a una pelea final. Lima se va llorando al oír que Tigresa moriría por Fausto, y Otaru sale a buscarla. Clasificación y géneros Acción Aventura Comedia</desc>
   </programme>
   <programme start="20261224200000 -0300" stop="20261224203000 -0300" channel="janimotion">
     <title lang="es">Programa</title>
@@ -2997,10 +2994,6 @@
   <programme start="20261227021300 -0300" stop="20261227030000 -0300" channel="janimotion">
     <title lang="es">Programa</title>
     <desc lang="es">Baoh, el visitante Horario 02:13 – 03:00 Episodio Baoh The Visitor Sinopsis Ikuro, de 17 años, es huésped de BAOH, un parásito creado por Doress. Escapa con Sumire, una chica psíquica, y Doress hará lo que sea por recuperarlos, pero BAOH puede convertirlo en una máquina de muerte. Clasificación y géneros Acción Sci-Fi Descargar .ics</desc>
-  </programme>
-  <programme start="20261224180000 -0300" stop="20261224193000 -0300" channel="telered.ar">
-    <title lang="es">Tardes Animados</title>
-    <desc lang="es">Bloque de entretenimiento animado para toda la familia con series de dibujos animados clásicos y contemporáneos. Una tarde de aventuras, humor y personajes inolvidables para chicos y grandes.</desc>
   </programme>
   <programme start="20261224180000 -0300" stop="20261224200000 -0300" channel="telered.ar">
     <title lang="es">Tardes animadas</title>
@@ -3391,10 +3384,6 @@
     <title lang="es">Cine de media noche</title>
     <desc lang="es">Ciclo de películas para la trasnoche.</desc>
   </programme>
-  <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="doble.c.tv">
-    <title lang="es">El Avatar (La Leyenda de Aang)</title>
-    <desc lang="es">Clasificación: Familiar</desc>
-  </programme>
   <programme start="20261224193000 -0300" stop="20261224200000 -0300" channel="doble.c.tv">
     <title lang="es">Los Años Maravillosos</title>
     <desc lang="es">Clasificación: Familiar</desc>
@@ -3598,10 +3587,6 @@
   <programme start="20261226230000 -0300" stop="20261227020000 -0300" channel="doble.c.tv">
     <title lang="es">Cine Estelar Noche</title>
     <desc lang="es">Clasificación: +14</desc>
-  </programme>
-  <programme start="20261223190500 -0300" stop="20261223193000 -0300" channel="0204">
-    <title lang="es">Entre fronteras</title>
-    <desc lang="es">Un espacio de actualidad sobre hechos noticiosos que permite conocer y analizar los fenómenos migratorios.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0204">
     <title lang="es">Telesur Noticias</title>
@@ -4435,6 +4420,10 @@
     <title lang="es">Enredados • Emisión del día 26/12/26</title>
     <desc lang="es">Repetición ║ Emisión del día 26/12/26 | Inicia un viaje al mundo digital y conoce los pros y contras de las redes sociales y las nuevas herramientas tecnológicas que mueven al mundo.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0204">
+    <title lang="es">🔴 Telesur Noticias</title>
+    <desc lang="es">En vivo ║ Noticias al momento desde los diversos escenarios de interés de la vida política, económica y social de toda América Latina, integrando así al mundo en una sola voz informativa. Con 12 corresponsalías y colaboradores especializados, extendidos a lo largo y ancho del continente, teleSUR Noticias emite minuto a minuto una perspectiva global de los procesos que deciden la historia de los pueblos de América Latina.</desc>
+  </programme>
   <programme start="20261223210000 -0300" stop="20261223213000 -0300" channel="0205">
     <title lang="es">DW Noticias</title>
     <desc lang="es">Explicaciones detalladas, análisis competentes, cobertura de la actualidad mundial: política, negocios, deporte y cultura. Perspectivas fascinantes más allá de los titulares. Atando cabos para espectadores de todo el mundo.</desc>
@@ -5059,13 +5048,9 @@
     <title lang="es">Rumbo a Escocia - Un cambio de vida radical</title>
     <desc lang="es">Una producción que sigue la historia de Lars, un ex agente de policía que estuvo a punto de morir durante un operativo de seguridad y toma la decisión de un cambio radical en su vida: dejar Alemania y mudarse a una remota isla escocesa en el Atlántico.</desc>
   </programme>
-  <programme start="20261223191000 -0300" stop="20261223192300 -0300" channel="0206">
-    <title lang="es">Reporteros</title>
-    <desc lang="es">Un equipo de reporteros de France 24 aborda un tema en profundidad o analiza un hecho destacado de la actualidad.</desc>
-  </programme>
-  <programme start="20261223192300 -0300" stop="20261223193000 -0300" channel="0206">
-    <title lang="es">Historia</title>
-    <desc lang="es">France 24 analiza las fechas más significativas de la historia de América Latina y del resto del mundo, poniéndolas en perspectiva con la actualidad.</desc>
+  <programme start="20261227023000 -0300" stop="20261227024500 -0300" channel="0205">
+    <title lang="es">Geopolítica • Por qué los &#x27;Patriot&#x27; se están acabando y por qué es tan difícil reponerlos</title>
+    <desc lang="es">Por qué los &#x27;Patriot&#x27; se están acabando y por qué es tan difícil reponerlos | Los misiles antiaéreos fabricados en Estados Unidos son los más eficientes del mundo. Pero las guerras de Ucrania e Irán han reducido los arsenales de los &#x27;Patriot&#x27;, también en el mismo Estados Unidos.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223194000 -0300" channel="0206">
     <title lang="es">Noticias</title>
@@ -6567,9 +6552,9 @@
     <title lang="es">Boleto de vuelta</title>
     <desc lang="es">Los reporteros y corresponsales de France 24 vuelven a lugares que en el pasado estuvieron en primera plana de la actualidad, traumatizados por la guerra y los desastres naturales o industriales, para mostrar cómo viven hoy sus habitantes.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="0209">
-    <title lang="es">Noticias</title>
-    <desc lang="es">Un completo resumen de la actualidad internacional.</desc>
+  <programme start="20261227023000 -0300" stop="20261227024000 -0300" channel="0206">
+    <title lang="es">Noticias - Edición nocturna</title>
+    <desc lang="es">Cobertura de las últimas noticias y la actualidad, con análisis y comentarios de nuestros expertos.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0209">
     <title lang="es">Conversando con Correa</title>
@@ -7239,6 +7224,10 @@
     <title lang="es">Cartas sobre la mesa • India: una superpotencia digital</title>
     <desc lang="es">India: una superpotencia digital | A pesar de que Honduras ha establecido un régimen de excepción para combatir las pandillas, los resultados están lejos de ser parecidos a los de su vecino, El Salvador. Esto se debe a que el crimen organizado se ha mezclado con los pandilleros, creando una estructura delictiva mucho más compleja de abordar. Hoy, en &#x27;Cartas sobre la mesa&#x27;, hablamos de las razones por las que la guerra contra las pandillas en Honduras no ha tenido los mismos efectos que en El Salvador.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0209">
+    <title lang="es">Entrevista mix</title>
+    <desc lang="es">Un espacio que presenta entrevistas a personalidades destacadas para discutir todo tipo de tópicos.</desc>
+  </programme>
   <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="0210">
     <title lang="es">Directo USA</title>
     <desc lang="es">Su conexión directa con Estados Unidos desde el centro del poder político en Washington, D. C.</desc>
@@ -7554,10 +7543,6 @@
   <programme start="20261227020000 -0300" stop="20261227030000 -0300" channel="0210">
     <title lang="es">Choque de opiniones</title>
     <desc lang="es">Prepárate a vivir el debate político más interesante de la televisión. Aquí confrontarán los puntos de vista opuestos sobre temas claves de Estados Unidos en la región. Un debate marcado por el rigor, la pasión y la veracidad.</desc>
-  </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="0215">
-    <title lang="es">The Lead With Jake Tapper</title>
-    <desc lang="es">CNN&#x27;s chief Washington correspondent, Jake Tapper, hosts this hour-long weekday afternoon program, which covers all the day&#x27;s top stories from around the country and the world, headlines that span politics, money, sports and popular culture. `The Lead&#x27; works to ensure that viewers are caught up on the stories that matter, often highlighting news that may have been overlooked. Prior to joining CNN, Tapper served as senior White House correspondent at ABC News.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0215">
     <title lang="es">World Sport</title>
@@ -7962,6 +7947,10 @@
   <programme start="20261227020000 -0300" stop="20261227023000 -0300" channel="0215">
     <title lang="es">CNN Newsroom</title>
     <desc lang="es">Estreno ║ Daily headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors include Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0215">
+    <title lang="es">World Sport</title>
+    <desc lang="es">Highlights and action from the world&#x27;s sporting competitions.</desc>
   </programme>
   <programme start="20261223180000 -0300" stop="20261223200000 -0300" channel="0222">
     <title lang="es">News: Good Morning, Japan</title>
@@ -8660,6 +8649,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
   <programme start="20261227001500 -0300" stop="20261227022000 -0300" channel="0318">
     <title lang="es">World Trigger</title>
     <desc lang="es">Cuando un portal a otra dimensión se abre en la Tierra, criaturas gigantes e invencibles entran en el planeta, amenazando a toda la humanidad, pero un grupo de guerreros utilizará la misma tecnología alienígena para combatirlas.</desc>
+  </programme>
+  <programme start="20261227022000 -0300" stop="20261227030000 -0300" channel="0318">
+    <title lang="es">Los Caballeros Del Zodiaco</title>
+    <desc lang="es">Un grupo de jóvenes guerreros denominados «caballeros» (o «santos»), cuyo protagonista es Seiya (caballero que porta la armadura de Pegaso). Estos guerreros luchan del lado de la diosa griega Atena, reencarnada en la humana Saori Kido para proteger a la humanidad de las fuerzas del mal que quieren dominar la Tierra. Para sus batallas, cada caballero utiliza su energía interior ligada al universo «cosmos», sus técnicas especiales de batalla, y sus armaduras, inspiradas en cada una de las 88 constelaciones del cielo.</desc>
   </programme>
   <programme start="20261223160000 -0300" stop="20261223200000 -0300" channel="0431">
     <title lang="es">DSports</title>
@@ -9369,10 +9362,6 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <title lang="es">Rammbock</title>
     <desc lang="es">Cuando el enamorado Michael llega a Berlín para devolverle un juego de llaves a su exnovia, Gabi, como excusa para volver a verla, encuentra su apartamento vacío salvo por un par de fontaneros que reparan la calefacción central. Justo cuando Michael se entera por el aprendiz del plomero, Harper, que Gabi ha aparecido por un tiempo pero regresará pronto, el aprendiz es atacado por su jefe, quien inesperada e inexplicablemente se ha transformado en un loco furioso. Juntos, Michael y Harper logran sacar al fontanero enloquecido del apartamento y atrincherarse sanos y salvos dentro. En cuestión de minutos, se encuentran atrapados en un bloque de apartamentos sitiado por una horda de personas igualmente locas, aparentemente hambrientas de carne humana.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="0629">
-    <title lang="es">Haciendo Iglesia</title>
-    <desc lang="es">Haciendo Iglesia Podcast existe para ayudar a pastores y líderes de iglesias a crecer. Somos mejores cuando estamos juntos. Este podcast será una conversación donde crecemos juntos, en aprender la voluntad de Dios para Su Iglesia.</desc>
-  </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0629">
     <title lang="es">Lo de Davi</title>
     <desc lang="es">David Di Marco explora misterios bíblicos, historias poco conocidas de las Escrituras, análisis de canciones y debates actuales.</desc>
@@ -9792,6 +9781,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
   <programme start="20261227020000 -0300" stop="20261227023000 -0300" channel="0629">
     <title lang="es">Haciendo Iglesia</title>
     <desc lang="es">Haciendo Iglesia Podcast existe para ayudar a pastores y líderes de iglesias a crecer. Somos mejores cuando estamos juntos. Este podcast será una conversación donde crecemos juntos, en aprender la voluntad de Dios para Su Iglesia.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0629">
+    <title lang="es">Bendita luz</title>
+    <desc lang="es">En compañía de la apóstol María Rosa de Morellato, recibe esa palabra de aliento y poder que tanto has esperado, para que vivas siempre lleno de alegría, fe y esperanza.</desc>
   </programme>
   <programme start="20261223180000 -0300" stop="20261223210000 -0300" channel="0302">
     <title lang="es">ETC</title>
@@ -10392,10 +10385,6 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
   <programme start="20261227021000 -0300" stop="20261227032400 -0300" channel="0302">
     <title lang="es">Hua Mulan</title>
     <desc lang="es">Hua Mu Lan se une al ejército en lugar de su padre. A pesar de sus desventajas físicas, sigue adelante y acaba ganándose el respeto del general Li Rong. En el transcurso, ver a sus compañeros perecer en el campo de batalla la deja marcada, y endurece su decisión de acabar con la guerra.</desc>
-  </programme>
-  <programme start="20261223191400 -0300" stop="20261223192500 -0300" channel="0308">
-    <title lang="es">El campamento de Lazlo • El primer amor de Lazlo</title>
-    <desc lang="es">El primer amor de Lazlo | Lazlo experimenta su primer amor, pero esto separará a los Jellies cuando Raj le diga a Lazlo: &quot;¡yo también la amo!&quot;.</desc>
   </programme>
   <programme start="20261223192500 -0300" stop="20261223193800 -0300" channel="0308">
     <title lang="es">El campamento de Lazlo • Día de padres</title>
@@ -11937,6 +11926,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <title lang="es">Don Gato y su pandilla • Pobre perrito</title>
     <desc lang="es">Pobre perrito | El nuevo perro de la policía es retirado a una vida en el callejón con Don Gato luego de morder al Comisionado, cuando éste intentaba usar el teléfono del Oficial Matute.</desc>
   </programme>
+  <programme start="20261227022700 -0300" stop="20261227025300 -0300" channel="0308">
+    <title lang="es">Don Gato y su pandilla • El violinista</title>
+    <desc lang="es">El violinista | Benito pierde los .000 por su aparición como violinista en el concierto que había arreglado Don Gato.</desc>
+  </programme>
   <programme start="20261223190000 -0300" stop="20261223194900 -0300" channel="0705">
     <title lang="es">Dra. Dee: Veterinaria de Alaska • No te metas con mamá</title>
     <desc lang="es">No te metas con mamá | Una estación de radio ayuda a la Dra. Dee a encontrar un hogar para un perro con necesidades especiales; el ganado se pone agresivo durante la castración; la Dra. Dee examina a un oso pardo recién despertado.</desc>
@@ -12333,6 +12326,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
     <title lang="es">Alaska: la última frontera • Viento y una oración</title>
     <desc lang="es">Viento y una oración | Otto y Levi llegan con energía eólica para la cabaña. Además, Atz Lee y Jane ayudan a Mike a construir una vieja casa en una cabaña, Tela recibe ayuda de los Kilcher y August vuelve a su casa en su cumpleaños número 21.</desc>
   </programme>
+  <programme start="20261227022400 -0300" stop="20261227031200 -0300" channel="0705">
+    <title lang="es">Costa Rica salvaje</title>
+    <desc lang="es">Conozca a los excepcionales y sigilosos ocelotes y pumas, y explore el vibrante mundo submarino que alberga la mayor cantidad de tiburones del planeta, en este viaje por tierras extraordinarias donde la naturaleza no deja de sorprender y deleitar.</desc>
+  </programme>
   <programme start="20261223185300 -0300" stop="20261223205600 -0300" channel="0829">
     <title lang="es">Viaje al centro de la Tierra</title>
     <desc lang="es">Durante una expedición científica en Islandia, el científico y visionario Trevor Anderson, su sobrino Sean y la bella guía local, Hannah, quedan inesperadamente atrapados en una cueva y la única forma de escape posible les lleva a adentrarse cada vez más en las entrañas de la tierra. Viajando a través de mundos nunca antes vistos, el trío se encuentra frente a frente con criaturas surrealistas e inimaginables, incluyendo a plantas devoradoras de hombres, pirañas voladoras gigantes, pájaros que brillan y los temidos dinosaurios de las primeras eras. Los aventureros se dan cuenta muy rápidamente de que está aumentando la actividad volcánica a su alrededor y deben buscar una manera de volver a la superficie antes de que sea demasiado tarde.</desc>
@@ -12512,6 +12509,10 @@ Toei Animation la describe como &quot;Una Historia Original de Anime&quot;, y es
   <programme start="20261227004700 -0300" stop="20261227022700 -0300" channel="0829">
     <title lang="es">Destino final 2</title>
     <desc lang="es">Viajando en la ruta con sus amigos, Kimberly Corman ve descarrilarse un camión de carga, el cual pierde el control y desata una reacción en cadena que deja como resultado metal retorcido y cuerpos inertes. Un momento más tarde descubre que solo fue una visión, hasta que todo se convierte en realidad frente a sus ojos. Pero ella sabe que nada ha terminado, y deberá comenzar una carrera contra el tiempo para sobrevivir.</desc>
+  </programme>
+  <programme start="20261227022700 -0300" stop="20261227040000 -0300" channel="0829">
+    <title lang="es">Destino final 3</title>
+    <desc lang="es">Cuando Wendy Christensen tiene una visión de un accidente en una montaña rusa que acaba con su vida y la de sus amigos, instantáneamente entra en pánico, lo que causa que varios de sus amigos bajen de la misma. El resto del grupo, incluido el novio de Wendy, queda atrapado en la montaña rusa y son víctimas del accidente. Ahora, con la muerte detrás de cada esquina, Wendy y Kevin Fischer deben intentar descifrar el plan de la Muerte antes de que los sobrevivientes restantes terminen muertos.</desc>
   </programme>
   <programme start="20261223185500 -0300" stop="20261223195500 -0300" channel="0636">
     <title lang="es">Valle Salvaje</title>
@@ -12829,9 +12830,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Sukha</title>
     <desc lang="es">Espacio diario para el conocimiento, la cultura y el bienestar con una mirada entretenida, con humor, nuevos formatos, conexiones en directo, tertulias y arte en vivo. Un lugar de encuentro para personas con curiosidad.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="0643">
-    <title lang="es">Detrás de la razón</title>
-    <desc lang="es">Espacio en el cual se buscan las causas y cuestiona los hechos de una noticia que afecta la realidad, utilizando diferentes perspectivas y puntos de vista para mostrar el otro lado del acontecer actual.</desc>
+  <programme start="20261227021500 -0300" stop="20261227033500 -0300" channel="0636">
+    <title lang="es">Españoles en el mundo</title>
+    <desc lang="es">Programa en el que españoles que residen fuera de España nos muestran su lugar de residencia y su entorno. En cada programa descubriremos un país nuevo, su gastronomía, lugares de interés de la mano de un grupo de españoles.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0643">
     <title lang="es">HispanTV noticias</title>
@@ -13577,6 +13578,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">La guerra de El Líbano, vida cotidiana</title>
     <desc lang="es">Este documental muestra la opresión y la tiranía que el régimen sionista ejerce sobre el pueblo libanés, retrata el desplazamiento masivo y la deambulación de ciudadanos, el brutal bombardeo de viviendas y el intento de paralizar el modo de vida del pueblo libanés.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0643">
+    <title lang="es">Mujeres de resistencia</title>
+    <desc lang="es">Desde el inicio de la lucha palestina, las mujeres han sido clave en la resistencia contra la ocupación israelí.</desc>
+  </programme>
   <programme start="20261223200500 -0300" stop="20261223210500 -0300" channel="0707">
     <title lang="es">Historias malditas</title>
     <desc lang="es">Hay historias y leyendas tan trágicas que las fuerzas que las desencadenaron solo pueden describirse como maldiciones.</desc>
@@ -14253,6 +14258,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Falco • Double peine - 2ème partie</title>
     <desc lang="es">Double peine - 2ème partie | Al descubrir que Audrey no fue la única víctima, Falco se da cuenta de que se enfrenta a un asesino en serie que fingió su propia muerte. Cuando otra mujer desaparece, corren contra el reloj mientras Falco se enfrenta a visiones perturbadoras.</desc>
   </programme>
+  <programme start="20261227021500 -0300" stop="20261227031100 -0300" channel="0808">
+    <title lang="es">Falco • Asfixia</title>
+    <desc lang="es">Asfixia | Romain y Eva se enfrentan a un caso complejo: la desaparición de una mujer. La investigación lleva a la policía al submundo parisino, donde se desvelan secretos y peligros. Mientras tanto, Carole encuentra un cirujano dispuesto a operar a Falco.</desc>
+  </programme>
   <programme start="20261223174200 -0300" stop="20261223193500 -0300" channel="0821">
     <title lang="es">Jumanji</title>
     <desc lang="es">Alan Parrish queda atrapado durante 25 años en un juego de mesa mágico y muy antiguo llamado Jumanji. Cuando por fin, es liberado por dos niños, una manada de animales exóticos queda también en libertad.</desc>
@@ -14609,10 +14618,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Encontré al Diablo</title>
     <desc lang="es">Kyung-chul es un psicópata peligroso que mata por placer. Ha cometido asesinatos en serie de una manera diabólica y sus víctimas son mujeres jóvenes, e incluso niñas. La policía lo ha perseguido durante mucho tiempo, sin poder atraparlo. Un día, Joo-yeon, la hija de un jefe de policía retirado, se convierte en su presa. Su prometido, un agente secreto, jura que hará todo lo posible para tomar venganza contra el criminal, incluso si eso significa que él debe convertirse en un monstruo.</desc>
   </programme>
-  <programme start="20261223172000 -0300" stop="20261223192200 -0300" channel="0823">
-    <title lang="es">Baywatch: guardianes de la bahía</title>
-    <desc lang="es">El devoto guardavidas Mitch Buchannon deberá aliarse con un bravucón socorrista novato para desenmascarar una trama delictiva que amenaza el futuro de la bahía.</desc>
-  </programme>
   <programme start="20261223192200 -0300" stop="20261223210900 -0300" channel="0823">
     <title lang="es">Novato en apuros</title>
     <desc lang="es">La trama gira en torno a Ben un vigilante de una escuela se secundaria que tiene un propósito: casarse con Ángela. Sus planes se ven truncados cuando se da cuenta de que tiene que conseguir la aprobación de James, el sobreprotector hermano de Ángela, un agente condecorado del departamento de policía de Atlanta. Para demostrar su valentía Ben decide unirse al departamento de su cuñado, y aunque ha conseguido superar las pruebas, tendrá que pasar la prueba más dura: acompañar a James en una patrulla de 24 horas por los suburbios de la cuidad.</desc>
@@ -14764,10 +14769,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227020400 -0300" stop="20261227034000 -0300" channel="0823">
     <title lang="es">Misterio en el bosque</title>
     <desc lang="es">Un grupo de investigadores analizan unas cintas que podrían aclarar la desaparición de tres estudiantes, los cuales intentan salvar la vida de una niña de 8 años que aparentemente ha sido secuestrada y cuya ropa encuentran llena de sangre en el desierto.</desc>
-  </programme>
-  <programme start="20261223174200 -0300" stop="20261223192100 -0300" channel="0824">
-    <title lang="es">Plan de escape: El rescate</title>
-    <desc lang="es">El experto en seguridad Ray Breslin es contratado para rescatar a la hija de un magnate de la tecnología de Hong Kong que ha sido secuestrada y puesta bajo custodia en una prisión de Letonia. Por si esto fuera poco, su novia también es capturada. Ahora, él y su equipo deberán realizar una misión de rescate que les llevará a enfrentarse a su peor enemigo mientras tratan de poner a salvo a los rehenes.</desc>
   </programme>
   <programme start="20261223192100 -0300" stop="20261223212500 -0300" channel="0824">
     <title lang="es">Reglas de compromiso</title>
@@ -15133,10 +15134,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">En la playa de Chesil</title>
     <desc lang="es">En la Inglaterra de 1962, Florence y Edward, vírgenes y enamorados, se casan y pasan su primera noche de bodas en un hotel, junto a la famosa Chesil Beach. Lo que sucede esa noche, entre sus palabras y sus silencios, cambiará sus vidas para siempre.</desc>
   </programme>
-  <programme start="20261223173500 -0300" stop="20261223191500 -0300" channel="0839">
-    <title lang="es">El juramento solemne</title>
-    <desc lang="es">Dora es una joven periodista que busca a su hermana melliza, quien ha desaparecido. Su investigación la conduce a Carol, una madre que necesita cuidadora para su pequeño hijo. Simulando ser una enfermera, Dora acepta el trabajo y comienza a buscar pistas sobre el vínculo entre su hermana y esta extraña familia. Sin embargo, descubre algo mucho más siniestro en la casa, algo de lo que ella puede ser la próxima víctima.</desc>
-  </programme>
   <programme start="20261223191500 -0300" stop="20261223205500 -0300" channel="0839">
     <title lang="es">D&#x27;Artagnan el 4to mosquetero</title>
     <desc lang="es">A instancias de su padre, el joven D&#x27;Artagnan viaja de la zona rural de Gascuña a París, donde se ve envuelto en un tortuoso complot entre los mosqueteros del rey y los guardias del cardenal Richelieu.</desc>
@@ -15264,10 +15261,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226230000 -0300" stop="20261227030000 -0300" channel="0839">
     <title lang="es">Multicinema</title>
     <desc lang="es">La información de este programa no se encuentra disponible.</desc>
-  </programme>
-  <programme start="20261223184500 -0300" stop="20261223193000 -0300" channel="0842">
-    <title lang="es">Crímenes en Nueva York • Desaparición en Brighton Beach</title>
-    <desc lang="es">Desaparición en Brighton Beach | Cuando un inmigrante ucraniano desaparece en Brighton Beach, un equipo de los mejores agentes de la policía de Nueva York, la fiscalía y el FBI se unen para averiguar lo ocurrido.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223201500 -0300" channel="0842">
     <title lang="es">Asesinatos en Navidad • Asesinato en Nochebuena</title>
@@ -15685,6 +15678,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">The Real Murders of Atlanta • Un trato mortal</title>
     <desc lang="es">Un trato mortal | Cuando un joven empresario recibe un disparo y su cadáver es abandonado en un pozo rural en las afueras de Atlanta, los detectives buscan frenéticamente pistas sobre quién cometió el horrible asesinato.</desc>
   </programme>
+  <programme start="20261227021500 -0300" stop="20261227030000 -0300" channel="0842">
+    <title lang="es">The Real Murders of Atlanta • Asesino de la cocaína</title>
+    <desc lang="es">Asesino de la cocaína | En el Atlanta vibrante de los años 90, un programador de IBM aparece muerto a tiros en su casa, rodeado de cocaína. Mientras la policía apunta al narcotráfico, una periodista tecnológica sospecha de algo más profundo: secretos corporativos, espionaje industrial y una verdad que podría cambiar el futuro de la informática.</desc>
+  </programme>
   <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="0851">
     <title lang="es">Hérouville Sessions • Sting y Shaggy</title>
     <desc lang="es">Sting y Shaggy | Continúa la aventura del estudio Hérouville con el legendario cantante Sting y el jamaiquino Shaggy. Producido como dúo, su álbum 44/876, hizo bailar a toda Europa durante el verano de 2018.</desc>
@@ -16001,10 +15998,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Hokusai</title>
     <desc lang="es">Katsushika Hokusai fue probablemente el pintor y grabador japonés más famoso y destacado de su generación, y el artista cuya fama cruzó los mares con mayor rapidez (su nombre ha sido popular en Europa durante mucho tiempo).Un artista polifacético y completo, su obra es laberíntica, y probablemente comprende unas 30.000 estampas, sin contar sus pinturas al óleo y los libros que ilustró. La vida del pintor fue rica, su obra prolífica, y ambas estuvieron impregnadas de una multitud de signos, la mayoría de los cuales nos son desconocidos. Emprendamos un viaje y hagamos una &quot;visita a Hokusai&quot;, en compañía de sus admiradores más ilustrados: conocedores japoneses familiarizados con todos estos signos.</desc>
   </programme>
-  <programme start="20261223172700 -0300" stop="20261223192800 -0300" channel="0855">
-    <title lang="es">Post mortem: Fotos del más allá</title>
-    <desc lang="es">Poco después de la Primera Guerra Mundial y en plena gripe española, un fotógrafo de autopsias y una niña se enfrentan a sucesos sobrenaturales.</desc>
-  </programme>
   <programme start="20261223192800 -0300" stop="20261223210400 -0300" channel="0855">
     <title lang="es">Cuerdas</title>
     <desc lang="es">Con el dolor por la muerte de su hermana todavía muy reciente, Elena, una joven tetrapléjica, se ha retirado a una masía en el campo con su padre. Allí tiene la ayuda de Athos, un pastor belga especialmente adiestrado para ayudarla. Sin embargo, quien debería ser el mejor amigo del hombre ha contraído una extraña enfermedad... y se ha convertido en su peor enemigo.</desc>
@@ -16192,6 +16185,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227010500 -0300" stop="20261227023100 -0300" channel="0855">
     <title lang="es">Nightmare Symphony</title>
     <desc lang="es">Frank LaLoggia llega a Kosovo para completar la producción de su película. Su colaboradora, Isabella, le ayuda a superar algunos obstáculos: un guionista insatisfecho y un productor solo interesado en el dinero.</desc>
+  </programme>
+  <programme start="20261227023100 -0300" stop="20261227041600 -0300" channel="0855">
+    <title lang="es">Vivarium</title>
+    <desc lang="es">Gemma (Imogen Poots) y Tom (Jesse Eisenberg) son una joven pareja que se ha planteado la compra de su primera casa. Para ello visitan una inmobiliaria donde los recibe un extraño agente de ventas, que les acompaña a Yonder, una nueva, misteriosa y peculiar urbanización donde todas las casas son idénticas, para mostrarles una vivienda unifamiliar para ellos. Volviendo de la visita, quedan atrapados en una laberíntica e interminable pesadilla surrealista.</desc>
   </programme>
   <programme start="20261223210000 -0300" stop="20261224010600 -0300" channel="0859">
     <title lang="es">Cine y series</title>
@@ -17149,6 +17146,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">South Park • El origen</title>
     <desc lang="es">El origen | Stan no puede parar de guardar cosas innecesarias en su armario y, al ser enviado con el Señor Mackey. Aunque para tratar su problema, se da cuenta de que él consejero de la escuela tiene el mismo trastorno de acumulación compulsiva que él.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227025500 -0300" channel="0812">
+    <title lang="es">South Park • Mapache vs Mapache y sus amigos</title>
+    <desc lang="es">Mapache vs Mapache y sus amigos | ¡Parece que el Coon es más nefasto incluso que el Señor Oscuro, Cthulhu! Mientras que castiga a sus antiguos amigos, Kenny lucha con la maldición de sus súper poderes a través de su alter ego, Mysterion.</desc>
+  </programme>
   <programme start="20261223185200 -0300" stop="20261223194000 -0300" channel="1604">
     <title lang="es">Detalles de un crimen • Tenemos a su hija</title>
     <desc lang="es">Tenemos a su hija | Cuando secuestran y asesinan en 1981 a Jamey Walker, una mujer joven con un futuro brillante, su madre Eleanor dedica el resto de su vida a hallar la causa de muerte esperando obtener justicia para Jamey.</desc>
@@ -17521,6 +17522,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Mentalidad asesina • Los 12 signos morirán</title>
     <desc lang="es">Los 12 signos morirán | La ciudad de Nueva York está presa del pánico. Cualquiera que utilice la frase &#x27;¿Cuál es tu signo?&#x27; podría ser un asesino, ya que un imitador del Zodíaco aterroriza a la ciudad. Detectives veteranos de la policía de Nueva York deben encontrarlo.</desc>
   </programme>
+  <programme start="20261227021600 -0300" stop="20261227030600 -0300" channel="1604">
+    <title lang="es">Mentalidad asesina • El asesino al aire libre</title>
+    <desc lang="es">El asesino al aire libre | No es inusual que hombres mueran en accidentes de caza, pero cuando los investigadores notan un patrón en las muertes, se dan cuenta de que hay un asesino en serie. Con la próxima temporada de caza por llegar, deben apurarse a encontrarlo.</desc>
+  </programme>
   <programme start="20261223191000 -0300" stop="20261223203500 -0300" channel="0621">
     <title lang="es">Un verano en Francia</title>
     <desc lang="es">Dos parejas de vacaciones en Francia ven cómo sus relaciones empiezan a desmoronarse cuando sentimientos ocultos salen a la superficie.</desc>
@@ -17712,10 +17717,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227014000 -0300" stop="20261227024500 -0300" channel="0621">
     <title lang="es">Rammbock</title>
     <desc lang="es">Cuando el enamorado Michael llega a Berlín para devolverle un juego de llaves a su exnovia, Gabi, como excusa para volver a verla, encuentra su apartamento vacío salvo por un par de fontaneros que reparan la calefacción central. Justo cuando Michael se entera por el aprendiz del plomero, Harper, que Gabi ha aparecido por un tiempo pero regresará pronto, el aprendiz es atacado por su jefe, quien inesperada e inexplicablemente se ha transformado en un loco furioso. Juntos, Michael y Harper logran sacar al fontanero enloquecido del apartamento y atrincherarse sanos y salvos dentro. En cuestión de minutos, se encuentran atrapados en un bloque de apartamentos sitiado por una horda de personas igualmente locas, aparentemente hambrientas de carne humana.</desc>
-  </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="1412">
-    <title lang="es">Acción de la NBA</title>
-    <desc lang="es">Programa semanal con reportajes, entrevistas y toda la información de la liga de baloncesto más espectacular: la NBA. Incluye resúmenes de los partidos de la jornada y entrevistas a los personajes más destacados.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="1412">
     <title lang="es">NBA esta noche</title>
@@ -18040,6 +18041,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227015500 -0300" stop="20261227022500 -0300" channel="1412">
     <title lang="es">SportsCenter Shorts • Nacho Fernández</title>
     <desc lang="es">Grabado ║ Nacho Fernández | Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
+  </programme>
+  <programme start="20261227022500 -0300" stop="20261227025500 -0300" channel="1412">
+    <title lang="es">SportsCenter Shorts • Felipe Melo</title>
+    <desc lang="es">Grabado ║ Felipe Melo | Un especial en el que podrás ver las mejores jugadas, resultados de los partidos, así como análisis y comentarios de las noticias más relevantes de las diferentes disciplinas competitivas.</desc>
   </programme>
   <programme start="20261223182500 -0300" stop="20261223200500 -0300" channel="0802">
     <title lang="es">7500: avión secuestrado</title>
@@ -18384,10 +18389,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227015000 -0300" stop="20261227035500 -0300" channel="1806">
     <title lang="es">La vida secreta de tus mascotas 2</title>
     <desc lang="es">Max se enfrenta a nuevos e importantes cambios en su vida: su dueña Katie no sólo se ha casado, sino que también ha sido madre por primera vez. En un viaje familiar al campo conoce a un perro granjero llamado Rooster, con el que aprende a dominar sus miedos. Mientras tanto, Gidget trata de recuperar el juguete favorito de Max de un apartamento repleto de gatos. Snowball, por otro lado, se embarca en una peligrosa misión para liberar a un tigre blanco, Hu, de sus captures en un circo de animales. Secuela de ‘Mascotas’</desc>
-  </programme>
-  <programme start="20261223172200 -0300" stop="20261223191800 -0300" channel="1814">
-    <title lang="es">Elysium</title>
-    <desc lang="es">En el año 2159, los seres humanos se dividen en dos grupos: los ricos, que viven en la estación espacial Elysium, y todos los demás, que sobreviven como pueden en un lugar devastado y superpoblado. Rhodes, una dura gobernante, promueve una rígida ley antimigración, cuyo objetivo es preservar el lujoso estilo de vida de los ciudadanos de la estación espacial. A pesar de ello, los habitantes de la Tierra harán todo lo posible por emigrar.</desc>
   </programme>
   <programme start="20261223191800 -0300" stop="20261223210800 -0300" channel="1814">
     <title lang="es">Last Christmas, otra oportunidad para amar</title>
@@ -18892,6 +18893,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227013800 -0300" stop="20261227022700 -0300" channel="3701">
     <title lang="es">Supervivencia al desnudo • Colombia: Marie y Olivier</title>
     <desc lang="es">Colombia: Marie y Olivier | Marie y Olivier deben enfrentarse a una prueba extrema de supervivencia: los dejan sin nada en una de las áreas más remotas del mundo. Tienen que aprender a arreglárselas solos en el medio de la selva.</desc>
+  </programme>
+  <programme start="20261227022700 -0300" stop="20261227031600 -0300" channel="3701">
+    <title lang="es">Mi historia de supervivencia • Atrapada bajo una roca</title>
+    <desc lang="es">Atrapada bajo una roca | Un adolescente debe dejar salir al héroe que lleva dentro cuando su familia queda varada en el Pacífico Sur. Por otro lado, un excursionista se tropieza con la roca equivocada.</desc>
   </programme>
   <programme start="20261223183000 -0300" stop="20261223200500 -0300" channel="1832">
     <title lang="es">Gato con botas</title>
@@ -19609,10 +19614,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">El show de la Copa Libertadores • Fase de grupos: A, B, C y D</title>
     <desc lang="es">Fase de grupos: A, B, C y D | Recopilación de los mejores momentos de los partidos de los grupos A, B, C y D de la Copa Libertadores 2026.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="2413">
-    <title lang="es">Rugby de Francia • Highlights del Campeonato de Francia</title>
-    <desc lang="es">Highlights del Campeonato de Francia | Los momentos más destacados del Campeonato de Francia.</desc>
-  </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="2413">
     <title lang="es">The Spirit of Yachting • SailGP 2026</title>
     <desc lang="es">SailGP 2026 | Recopilación de los momentos más destacados de la temporada 2026 del SailGP. Disputado del 17 de enero al 29 de noviembre de 2026.</desc>
@@ -19872,10 +19873,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227020000 -0300" stop="20261227030000 -0300" channel="2413">
     <title lang="es">ESPN Compact • Premier Pádel México Major: Final femenina</title>
     <desc lang="es">Premier Pádel México Major: Final femenina | Los momentos más destacados de la final femenina del Premier Pádel México Major 2026. Desde la Arena GNP Seguros, en Acapulco. Disputado el 29 de noviembre de 2026.</desc>
-  </programme>
-  <programme start="20261223162000 -0300" stop="20261223192000 -0300" channel="1836">
-    <title lang="es">El Hobbit: Un viaje inesperado</title>
-    <desc lang="es">Precuela de la trilogía &quot;El Señor de los Anillos&quot;, obra de J.R.R. Tolkien. En compañía del mago Gandalf y de trece enanos, el hobbit Bilbo Bolsón emprende un viaje a través del país de los elfos y los bosques de los trolls, desde las mazmorras de los orcos hasta la Montaña Solitaria, donde el dragón Smaug esconde el tesoro de los Enanos. Finalmente, en las profundidades de la Tierra, encuentra el Anillo Único, hipnótico objeto que será posteriormente causa de tantas sangrientas batallas en la Tierra Media.</desc>
   </programme>
   <programme start="20261223192000 -0300" stop="20261223210500 -0300" channel="1836">
     <title lang="es">Legalmente Rubia</title>
@@ -20430,6 +20427,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227010000 -0300" stop="20261227023000 -0300" channel="XXX8">
     <title lang="es">Bellezas ardientes y doble placer</title>
     <desc lang="es">La información de este programa no se encuentra disponible.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227040000 -0300" channel="XXX8">
+    <title lang="es">¡Jóvenes de 19 gozadas!</title>
+    <desc lang="es">Estas pervertidas de 19 años ruegan por ser bañadas en placer y sentir cómo las cargas estallan dentro mientras sus ranuras apretadas y húmedas son embestidas profundamente.</desc>
   </programme>
   <programme start="20261223190500 -0300" stop="20261223205400 -0300" channel="0818">
     <title lang="es">The Phoenician Scheme</title>
@@ -22067,6 +22068,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">DAN DA DAN • The Evil Eye</title>
     <desc lang="es">The Evil Eye | Jiji intenta evitar que Momo y Okarun, que están siendo controlados por ondas telepáticas, se suiciden.</desc>
   </programme>
+  <programme start="20261227022200 -0300" stop="20261227024800 -0300" channel="0850">
+    <title lang="es">Death Note • Transfer</title>
+    <desc lang="es">Transfer | Near cree que Kira forma parte de la Japanese Task Force.</desc>
+  </programme>
   <programme start="20261223200700 -0300" stop="20261223220000 -0300" channel="0807">
     <title lang="es">Un día en el paraíso</title>
     <desc lang="es">En una discoteca de moda, un experimentado fotógrafo y una modelo experimentan las delicias del amor a primera vista.</desc>
@@ -22406,6 +22411,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227020000 -0300" stop="20261227023000 -0300" channel="1409">
     <title lang="es">Líbero • vs</title>
     <desc lang="es">Repetición ║ vs | La icónica sección de Líbero con entrevistas de Matías Pelliccioni a las figuras del deporte.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227053000 -0300" channel="1409">
+    <title lang="es">Boxeo de primera • Velada completa</title>
+    <desc lang="es">Repetición ║ Velada completa | Las peleas más importantes del boxeo argentino e internacional.</desc>
   </programme>
   <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="1610">
     <title lang="es">Me voy a comer el mundo</title>
@@ -22879,6 +22888,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">La cocina de los clubes • Club Trebolense, Club Unión</title>
     <desc lang="es">Club Trebolense, Club Unión | La cantina del Club Atlético Trebolense de la ciudad del Trébol, Santa Fe y su volcán de ñoquis o de malfattis servidos en pan de campo son los platos más pedidos. En la cantina del Club Unión preparan una famosa bondiola a la mostaza en disco.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="1610">
+    <title lang="es">Tapeo español</title>
+    <desc lang="es">T1 E8 | La información de este programa no se encuentra disponible.</desc>
+  </programme>
   <programme start="20261223191200 -0300" stop="20261223200000 -0300" channel="0704">
     <title lang="es">Oro salvaje • A correr</title>
     <desc lang="es">A correr | Scott y George se enfrentan a enormes desafíos en lados opuestos del mundo. George debe arriesgar su vida en un acuerdo peligroso y Scott debe decidir si regresará alguna vez a Ghana.</desc>
@@ -23270,6 +23283,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227013600 -0300" stop="20261227022400 -0300" channel="0704">
     <title lang="es">Espadas legendarias • Matadragones</title>
     <desc lang="es">Matadragones | Un caballero moderno excéntrico contrata a Mike para construir una espada gigante con forma de dragón que lance llamas de verdad. Erik, el asistente de soldador, le apuesta a Mike que puede hacer su propia arma de primera calidad.</desc>
+  </programme>
+  <programme start="20261227022400 -0300" stop="20261227031200 -0300" channel="0704">
+    <title lang="es">Hoteles: secretos y leyendas • Doctor mentiroso, el metro de Portland, Guerra Civil</title>
+    <desc lang="es">Doctor mentiroso, el metro de Portland, Guerra Civil | Un centro falso para el tratamiento del cáncer, un bar de hotel donde los clientes fueron obligados a hacer trabajos forzados, el asesinato de un general de la Guerra Civil y un extraño sistema de cuevas.</desc>
   </programme>
   <programme start="20261223191200 -0300" stop="20261223200000 -0300" channel="0703">
     <title lang="es">Productores de armas • El más rápido</title>
@@ -23667,6 +23684,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Archivos inexplicables • El misterio de la Isla de Pascua</title>
     <desc lang="es">El misterio de la Isla de Pascua | Los arqueólogos han luchado durante siglos para entender las antiguas estatuas moai de la Isla de Pascua y el propósito detrás de su misteriosa ubicación. Ahora, los expertos usan la tecnología para revelar la lógica oculta detrás de las ubicaciones.</desc>
   </programme>
+  <programme start="20261227022400 -0300" stop="20261227031200 -0300" channel="0703">
+    <title lang="es">Expedición X • Las ruinas del Amazonas</title>
+    <desc lang="es">Las ruinas del Amazonas | El equipo explora un puesto de avanzada abandonado y embrujado en la selva amazónica. Tras reunirse con tribus en lo más profundo de la selva, oyen cosas extrañas por la noche que les causan pánico.</desc>
+  </programme>
   <programme start="20261223185000 -0300" stop="20261223204500 -0300" channel="1841">
     <title lang="es">La ciudad perdida</title>
     <desc lang="es">Las novelas de Loretta Sage están plagadas de tumbas antiguas y osadas aventuras, pero eso no significa que ella esté preparada para lidiar con ellas en la vida real. Cuando un excéntrico multimillonario la secuestra para localizar una legendaria ciudad perdida, el apuesto modelo de portadas de Loretta, Alan, sale en una misión de rescate heroica, aunque desventurada. En medio de una épica y excitante travesía por la jungla, la desafortunada pareja debe trabajar a la par para sobrevivir a la naturaleza y a ellos mismos, y para encontrar el mítico tesoro de la ciudad, antes de que se pierda para siempre.</desc>
@@ -24054,6 +24075,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227012500 -0300" stop="20261227022000 -0300" channel="1418">
     <title lang="es">Review • Belgrano vs River Plate, Fecha Grupo B, Estadio Julio Cesar Villagra</title>
     <desc lang="es">Grabado ║ Belgrano vs River Plate, Fecha Grupo B, Estadio Julio Cesar Villagra | Revive los mejores momentos de los partidos del torneo Clausura 2026 de la Liga Profesional de Fútbol.</desc>
+  </programme>
+  <programme start="20261227022000 -0300" stop="20261227031500 -0300" channel="1418">
+    <title lang="es">Review • Boca Jrs. vs Gimnasia (LP), Cuartos de final, Estadio Alberto J. Armando</title>
+    <desc lang="es">Grabado ║ Boca Jrs. vs Gimnasia (LP), Cuartos de final, Estadio Alberto J. Armando | Revive los mejores momentos de los partidos del torneo Clausura 2026 de la Liga Profesional de Fútbol.</desc>
   </programme>
   <programme start="20261223190000 -0300" stop="20261223200000 -0300" channel="0414">
     <title lang="es">UEFA Europa &amp; Conference League Magazine</title>
@@ -25063,10 +25088,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Fútbol Americano NFL • Cincinnati Bengals vs Indianapolis Colts</title>
     <desc lang="es">Cincinnati Bengals vs Indianapolis Colts | Semana 16 de la temporada regular 2026 de la NFL. Indianapolis Colts busca la primera victoria frente a Cincinnati Bengals desde el 2020. Los Bengals registran una marca de 6-3 contra equipos de la Conferencia Americana.</desc>
   </programme>
-  <programme start="20261223182000 -0300" stop="20261223191500 -0300" channel="0605">
-    <title lang="es">En lo profundo de Norteamérica • El salvaje oeste</title>
-    <desc lang="es">El salvaje oeste | Caminamos por bosques canadienses, contemplamos enormes secuoyas y exploramos bosques de algas gigantes con Lizzie mientras se conoce la salvaje costa oeste de América del Norte. Además, una mirada a los lobos y osos mientras los salmones nadan río arriba para desovar.</desc>
-  </programme>
   <programme start="20261223191500 -0300" stop="20261223201000 -0300" channel="0605">
     <title lang="es">América Latina salvaje • El reino del oso de anteojos</title>
     <desc lang="es">El reino del oso de anteojos | En las montañas del Perú, un pequeño grupo de osos de anteojos lucha por la supervivencia. La huérfana Amazona debe aprender a pararse sobre sus propios pies. Envejecer Tongo se está quedando sin tiempo para encontrar un compañero, mientras que la deseable Cholita está jugando muy difícil de conseguir.</desc>
@@ -26035,10 +26056,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Un paseo por las tumbas</title>
     <desc lang="es">Matt Scudde es un ex policía de Nueva York que trabaja como detective privado en el límite de la legalidad. Este acepta a regañadientes ayudar a un traficante de heroína para atrapar a los hombres que secuestraron y asesinaron con saña a su esposa. Al descubrir que no es la primera vez que esos hombres han cometido este tipo de crímenes, decide recorrer las calles para detener a los asesinos antes de que vuelvan a matar.</desc>
   </programme>
-  <programme start="20261223185500 -0300" stop="20261223192000 -0300" channel="0845">
-    <title lang="es">Brooklyn Nine-Nine • La gripe azul</title>
-    <desc lang="es">La gripe azul | El Capitán Holt y Amy administran un recinto con poco personal; Jake y Charles investigan.</desc>
-  </programme>
   <programme start="20261223192000 -0300" stop="20261223194500 -0300" channel="0845">
     <title lang="es">Brooklyn Nine-Nine • Equilibrio</title>
     <desc lang="es">Equilibrio | Jake y Amy crean un sistema para equilibrar el trabajo y el cuidado de los niños. Rosa recibe a un nuevo huésped en su casa.</desc>
@@ -26719,9 +26736,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Parks and Recreation • Los Rangers de Pawnee</title>
     <desc lang="es">Los Rangers de Pawnee | Los Pawnee Rangers de Ron y el grupo de exploradores competidores de Leslie, las Diosas Pawnee, comparten un fin de semana en el desierto. Ben se une a Tom y Donna en el día de descanso. Chris se interesa por la hija de Jerry.</desc>
   </programme>
-  <programme start="20261223184500 -0300" stop="20261223193000 -0300" channel="0844">
-    <title lang="es">FBI • Crisis</title>
-    <desc lang="es">Crisis | Después de que una misteriosa arma biológica deja dos personas muertas, el equipo corre para descubrir quién estaba detrás del ataque y detener el siguiente.</desc>
+  <programme start="20261227022500 -0300" stop="20261227025000 -0300" channel="0845">
+    <title lang="es">Parks and Recreation • Reunión y bienvenida</title>
+    <desc lang="es">Reunión y bienvenida | La oportunidad de Leslie de ganar votos en la comunidad empresarial es saboteada por Tom, que quiere promover Entertainment 7Twenty. Mientras tanto, Andy y April organizan una fiesta de Halloween, pero no avisan a Ben con antelación.</desc>
   </programme>
   <programme start="20261223193000 -0300" stop="20261223201500 -0300" channel="0844">
     <title lang="es">FBI • El protegido</title>
@@ -27263,6 +27280,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Golpe bajo: El juego final</title>
     <desc lang="es">Mariscal de campo pro, Paul Crewe y ex campeón del colegio y entrenador, Nate Scarboro cumple una condena en la misma prisión. Pedido reunir un equipo de presidiarios para tomar las guardias, Crewe alista la ayuda de Scarboro para entrenar a los presidiarios a la victoria en un juego del fútbol &#x27;fijado&#x27; para resultar tras totalmente otro camino.</desc>
   </programme>
+  <programme start="20261227022100 -0300" stop="20261227035400 -0300" channel="0805">
+    <title lang="es">Jack y Jill</title>
+    <desc lang="es">Jack Sadelstein, un exitoso ejecutivo de publicidad en Los Ángeles con una bella esposa e hijos, teme un evento cada año: la visita de Acción de Gracias de su hermana gemela Jill. La necesidad y la agresividad pasiva de Jill enloquecen a Jack, volcando su vida normalmente tranquila.</desc>
+  </programme>
   <programme start="20261223173000 -0300" stop="20261223200000 -0300" channel="0625">
     <title lang="es">EWTN Noticias</title>
     <desc lang="es">Noticias católicas del mundo, las actividades del papa y reportajes sobre destacados católicos de Sudamérica y Centroamérica.</desc>
@@ -27747,6 +27768,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Cocina franciscana • Cazuela de merluza y pasta con col</title>
     <desc lang="es">Cazuela de merluza y pasta con col | CAZUELA DE MERLUZA: En esta ocasión, cocinaremos una merluza en una salsa 100% con sabor a mar. PASTA CON COL: La col es la reina de los vegetales de invierno. En esta ocasión, nos trasladamos a Italia, la tierra de San Francisco de Asís, para prepararla con col. Pasta con col, Col con pasta... lo que prefieran.</desc>
   </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0625">
+    <title lang="es">Santo Rosario - Misterios gloriosos</title>
+    <desc lang="es">Realicemos una plegaria popular a la Virgen María que contempla los misterios de nuestra fe.</desc>
+  </programme>
   <programme start="20261223205000 -0300" stop="20261223214000 -0300" channel="0619">
     <title lang="es">Crímenes reales: ¿Sucedió aquí?</title>
     <desc lang="es">Se exploran casos de asesinato en pequeños pueblos de todo Estados Unidos. Familiares y personas de la zona explican el impacto de cada historia, así como los desafíos que enfrenta la justicia en los pequeños pueblos.</desc>
@@ -28082,6 +28107,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227000000 -0300" stop="20261227022700 -0300" channel="0846">
     <title lang="es">Clemency</title>
     <desc lang="es">Bernadine Williams es una funcionaria de prisiones que, a lo largo de varios años, se ha alejado cada vez más de su marido para centrarse en realizar ejecuciones en una prisión de máxima seguridad. Cuando empieza a generar una relación especial con uno de los presos que ingresan en su sector, Anthony Woods, Williams comienza a darse cuenta de que algo ha cambiado dentro de su ser.</desc>
+  </programme>
+  <programme start="20261227022700 -0300" stop="20261227044400 -0300" channel="0846">
+    <title lang="es">Amor ciego</title>
+    <desc lang="es">Hal Larsen es un muchacho superficial que sólo encuentra bellas a las chicas que parecen supermodelos. Sin embargo, después de ser sometido a una sesión de hipnosis por un conocido gurú, sólo será capaz de ver la belleza interior de las mujeres. Rosemary, una chica obesa y bondadosa, se cruzará en su camino y Hal se enamorará locamente de ella.</desc>
   </programme>
   <programme start="20261223174000 -0300" stop="20261223200100 -0300" channel="3801">
     <title lang="es">Una noche en el museo</title>
@@ -28831,10 +28860,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Asesinos de élite</title>
     <desc lang="es">Varios ex miembros de las fuerzas especiales son contratados por un jeque árabe para matar a unos miembros del Servicio Especial Aéreo británico, culpables de la muerte de tres de sus hijos durante unos disturbios en Omán diez años antes.</desc>
   </programme>
-  <programme start="20261223190000 -0300" stop="20261223193000 -0300" channel="0623">
-    <title lang="es">Arraigadas en Jesús</title>
-    <desc lang="es">La información de este programa no se encuentra disponible.</desc>
-  </programme>
   <programme start="20261223193000 -0300" stop="20261223200000 -0300" channel="0623">
     <title lang="es">Una palabra del corazón de Dios</title>
     <desc lang="es">Se reflexiona sobre cómo el amor a Dios puede enfriarse y la necesidad de volver a una relación sincera y apasionada con él.</desc>
@@ -29346,6 +29371,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227010000 -0300" stop="20261227023000 -0300" channel="0623">
     <title lang="es">Especiales de Navidad</title>
     <desc lang="es">Programas diversos celebrando la Navidad.</desc>
+  </programme>
+  <programme start="20261227023000 -0300" stop="20261227030000 -0300" channel="0623">
+    <title lang="es">Compañía de Mujeres</title>
+    <desc lang="es">Movimiento de mujeres cristianas con excelencia en los dones, talentos y capacidades para llevar el mensaje de Jesucristo a todo el mundo con prédicas para la reflexión y la edificación espiritual.</desc>
   </programme>
   <programme start="20261223184500 -0300" stop="20261223202100 -0300" channel="0706">
     <title lang="es">Una historia épica de las cosas cotidianas</title>
@@ -31187,10 +31216,11 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Buying Alaska • Cazar, pescar y algo más</title>
     <desc lang="es">Cazar, pescar y algo más | Bud Jacque, jubilado de la marina mercante, busca una casa en Alaska con su esposa Susan. Tiene gustos sencillos: solo desea una vista fabulosa y un sitio para pasar el tiempo cazando y pescando. Pero quizá su esposa quiera algo más.</desc>
   </programme>
-  <programme start="20261224141445 -0300" stop="20261224143000 -0300" channel="531">
-    <title lang="es">Soul Hunter</title>
+  <programme start="20261227022400 -0300" stop="20261227024800 -0300" channel="0607">
+    <title lang="es">El mejor hotel • Nueva York</title>
+    <desc lang="es">Nueva York | Tom y Michelle Billionis realizan su primer viaje a Nueva York, donde tienen la oportunidad de probar tres hoteles muy diferentes. Con un presupuesto de 4.500 dólares, elegir el mejor será un reto.</desc>
   </programme>
-  <programme start="20261224143000 -0300" stop="20261224150000 -0300" channel="531">
+  <programme start="20261224143159 -0300" stop="20261224150000 -0300" channel="531">
     <title lang="es">Trigun</title>
   </programme>
   <programme start="20261224150000 -0300" stop="20261224153000 -0300" channel="531">
@@ -31391,13 +31421,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226060000 -0300" stop="20261226070000 -0300" channel="531">
     <title lang="es">Ranma 1/2</title>
   </programme>
-  <programme start="20261226070000 -0300" stop="20261226141445 -0300" channel="531">
+  <programme start="20261226070000 -0300" stop="20261226143159 -0300" channel="531">
     <title lang="es">Maratones EnerGeek</title>
   </programme>
-  <programme start="20261224141445 -0300" stop="20261224143000 -0300" channel="532">
-    <title lang="es">Action Man</title>
-  </programme>
-  <programme start="20261224143000 -0300" stop="20261224150000 -0300" channel="532">
+  <programme start="20261224143159 -0300" stop="20261224150000 -0300" channel="532">
     <title lang="es">La pequeña lulu</title>
   </programme>
   <programme start="20261224150000 -0300" stop="20261224160000 -0300" channel="532">
@@ -31598,10 +31625,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226060000 -0300" stop="20261226070000 -0300" channel="532">
     <title lang="es">Qué raro</title>
   </programme>
-  <programme start="20261226070000 -0300" stop="20261226141445 -0300" channel="532">
+  <programme start="20261226070000 -0300" stop="20261226143159 -0300" channel="532">
     <title lang="es">Maratones</title>
   </programme>
-  <programme start="20261224141445 -0300" stop="20261224150212 -0300" channel="536">
+  <programme start="20261224143159 -0300" stop="20261224150212 -0300" channel="536">
     <title lang="es">En busca del coral</title>
   </programme>
   <programme start="20261224150212 -0300" stop="20261224154729 -0300" channel="536">
@@ -31760,7 +31787,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226130558 -0300" stop="20261226135926 -0300" channel="536">
     <title lang="es">Bicitantes: Bangkok</title>
   </programme>
-  <programme start="20261226135926 -0300" stop="20261226141445 -0300" channel="536">
+  <programme start="20261226135926 -0300" stop="20261226143159 -0300" channel="536">
     <title lang="es">Nostradamus: Capítulo 8</title>
   </programme>
   <programme start="20261224140000 -0300" stop="20261224150000 -0300" channel="537">
@@ -32051,7 +32078,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226130000 -0300" stop="20261226140000 -0300" channel="538">
     <title lang="es">Programación Musical</title>
   </programme>
-  <programme start="20261224141445 -0300" stop="20261224154952 -0300" channel="539">
+  <programme start="20261224143159 -0300" stop="20261224154952 -0300" channel="539">
     <title lang="es">El Joven Manos De Tijera</title>
   </programme>
   <programme start="20261224154952 -0300" stop="20261224174327 -0300" channel="539">
@@ -32126,7 +32153,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226114431 -0300" stop="20261226131625 -0300" channel="539">
     <title lang="es">El Señor Mamá</title>
   </programme>
-  <programme start="20261226131625 -0300" stop="20261226141445 -0300" channel="539">
+  <programme start="20261226131625 -0300" stop="20261226143159 -0300" channel="539">
     <title lang="es">De Mendigo A Millonario</title>
   </programme>
   <programme start="20261224140000 -0300" stop="20261224150000 -0300" channel="567">
@@ -32993,7 +33020,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226130000 -0300" stop="20261226140000 -0300" channel="664">
     <title lang="es">Sin información</title>
   </programme>
-  <programme start="20261224141445 -0300" stop="20261224145133 -0300" channel="633">
+  <programme start="20261224143159 -0300" stop="20261224145133 -0300" channel="633">
     <title lang="es">Corazón Valiente</title>
   </programme>
   <programme start="20261224145133 -0300" stop="20261224163327 -0300" channel="633">
@@ -33068,7 +33095,7 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261226114537 -0300" stop="20261226132655 -0300" channel="633">
     <title lang="es">Red de Corrupción</title>
   </programme>
-  <programme start="20261226132655 -0300" stop="20261226141445 -0300" channel="633">
+  <programme start="20261226132655 -0300" stop="20261226143159 -0300" channel="633">
     <title lang="es">Profesión peligro</title>
   </programme>
   <programme start="20261224174600 -0300" stop="20261224181000 -0300" channel="66a11a21a79dea0008aa90ca">
@@ -35759,10 +35786,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">2023 FIFA Women&#x27;s World Cup</title>
     <desc lang="es">Watch the full match replay between England and Nigeria played at Brisbane Stadium.</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="ES3400004SS">
-    <title lang="es">Banished: The Taliban&#x27;s War On Women</title>
-    <desc lang="es">Five years after the Taliban seized back power in Afghanistan, Alex Crawford returns to find a country in crisis.</desc>
-  </programme>
   <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="ES3400004SS">
     <title lang="es">The Wrap</title>
     <desc lang="es">Debate, analysis, and insight on the biggest news stories of the day from the UK and around the world.</desc>
@@ -35795,13 +35818,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Sky News</title>
     <desc lang="es">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
-  <programme start="20261224181400 -0300" stop="20261224184600 -0300" channel="ESBC1700004PX">
-    <title lang="es">Close Up</title>
-    <desc lang="es">La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
-  </programme>
-  <programme start="20261224184600 -0300" stop="20261224191700 -0300" channel="ESBC1700004PX">
-    <title lang="es">Close Up</title>
-    <desc lang="es">La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
+  <programme start="20261225010000 -0300" stop="20261225020000 -0300" channel="ES3400004SS">
+    <title lang="es">Sky News</title>
+    <desc lang="es">A look at the latest local and international news, financial updates, top sporting headlines, and weather summaries.</desc>
   </programme>
   <programme start="20261224191700 -0300" stop="20261224194800 -0300" channel="ESBC1700004PX">
     <title lang="es">Close Up</title>
@@ -35847,9 +35866,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Close Up</title>
     <desc lang="es">La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
   </programme>
-  <programme start="20261224165000 -0300" stop="20261224183956 -0300" channel="ESBC2700003T8">
-    <title lang="es">Una Vida</title>
-    <desc lang="es">Una hermosa música callejera que sufre de pérdida de memoria cruza su camino con un neurocientífico desilusionado que decide ayudarla. Juntos emprenden un viaje inesperado por Nueva Orleans, donde el jazz, la música y los recuerdos podrían cambiar sus vidas.</desc>
+  <programme start="20261225004900 -0300" stop="20261225012000 -0300" channel="ESBC1700004PX">
+    <title lang="es">Close Up</title>
+    <desc lang="es">La historia, el glamour, la cinematografía y los cotilleos de tus estrellas favoritas de Hollywood.</desc>
   </programme>
   <programme start="20261224183956 -0300" stop="20261224202834 -0300" channel="ESBC2700003T8">
     <title lang="es">Belleza en lo Roto</title>
@@ -35867,6 +35886,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Detrás de las líneas</title>
     <desc lang="es">Al final de la Segunda Guerra Mundial, un escuadrón británico es derribado por fuerzas alemanas rebeldes. Herido y perdido tras las líneas enemigas, Sydney Baker es rescatado por un soldado estadounidense. Juntos deberán vencer sus miedos y abrirse paso para volver con vida.</desc>
   </programme>
+  <programme start="20261225003658 -0300" stop="20261225023729 -0300" channel="ESBC2700003T8">
+    <title lang="es">El pirata</title>
+    <desc lang="es">El pirata griego reconvertido en hombre de negocios Ioannis Varvakis hizo fortuna vendiendo caviar en Rusia y en todo el mundo. Varvakis lucha toda su vida por la libertad para sí mismo y luego para su país.</desc>
+  </programme>
   <programme start="20261224181757 -0300" stop="20261224193142 -0300" channel="ESBC40000248">
     <title lang="es">La Rusa</title>
     <desc lang="es">Tito es un hombre de 50 anos que atraviesa una crisis personal y decide regresar a su ciudad. Cuando llega, se encuentra con un pueblo mucho mas tranquilo y deprimido, dominado por la familia Crespo.</desc>
@@ -35882,6 +35905,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261224225859 -0300" stop="20261225005014 -0300" channel="ESBC40000248">
     <title lang="es">Deadly Virtues: Love.Honour.Obey</title>
     <desc lang="es">A stranger breaks into the house of a couple, ties up the husband and, having a whole weekend at his hand, plays a slow game with the woman, a game of threats, fear, obedience - and intimacy.</desc>
+  </programme>
+  <programme start="20261225005014 -0300" stop="20261225022147 -0300" channel="ESBC40000248">
+    <title lang="es">Billy The Kid Versus Dracula</title>
+    <desc lang="es">Dracula travels to the American West, intent on making a beautiful ranch owner his next victim. Her fiance, outlaw Billy the Kid, finds out about it and rushes to save her.</desc>
   </programme>
   <programme start="20261224174437 -0300" stop="20261224193052 -0300" channel="ESBC2700002LO">
     <title lang="es">Entre buitres</title>
@@ -35902,14 +35929,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261225000138 -0300" stop="20261225015906 -0300" channel="ESBC2700002LO">
     <title lang="es">Juan Moreira</title>
     <desc lang="es">A finales del siglo XIX, el arriero Juan Moreira es un buen gaucho y trabajador que, como muchos otros, es objeto de abusos y humillaciones por parte de los poderosos: los terratenientes de la policía.</desc>
-  </programme>
-  <programme start="20261224181307 -0300" stop="20261224183850 -0300" channel="ES300029LP">
-    <title lang="es">El síndrome de la isla remota Parte 1</title>
-    <desc lang="es">La Brigada SOS es invitada a un retiro de vacaciones de verano en una mansión en una isla remota y Haruhi está convencida de que ocurrirá algo extraño. Para desgracia de Kyon, al tercer día, el propietario de la mansión es hallado muerto.</desc>
-  </programme>
-  <programme start="20261224183850 -0300" stop="20261224190443 -0300" channel="ES300029LP">
-    <title lang="es">Make a Choice</title>
-    <desc lang="es">Finn logra rescatar a un joven que han secuestrado frente a sus ojos usando el poder de Neo New Nambu. Sin embargo, no pude quedarse callado ante la actitud del joven, que es descarado, irrespetuoso y extremadamente arrogante.</desc>
   </programme>
   <programme start="20261224190443 -0300" stop="20261224193036 -0300" channel="ES300029LP">
     <title lang="es">Crazy Rich</title>
@@ -35963,13 +35982,13 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">El emblema de la rosa</title>
     <desc lang="es">Utena es obsequiada con una entrada para asistir a la representación de la obra “El cuento de la rosa” a cargo del club de teatro. Esa noche, sueña con el recuerdo de su primer encuentro con aquel príncipe…</desc>
   </programme>
-  <programme start="20261224181613 -0300" stop="20261224184206 -0300" channel="ES3000288I">
-    <title lang="es">¡Muro de acero! ¡Los cinco de la mansión Kurogane!</title>
-    <desc lang="es">Tokyo, Nagoya y Osaka se encuentran bajo el asedio de las Bestias Mecánicas y, con Koji en la Casa Kurogane, Sayaka y los demás poco pueden hacer contra ellas. Su misión es la de proteger a cualquier precio el laboratorio de energía fotónica.</desc>
+  <programme start="20261225004516 -0300" stop="20261225011055 -0300" channel="ES300029LP">
+    <title lang="es">El amor que germinó en invierno</title>
+    <desc lang="es">Aquella persona que se alce victoriosa en el próximo duelo será quien consiga revolucionar el mundo. El oponente principal, Tôuga, decide poner a prueba a Akio respecto a la candidatura de Utena.</desc>
   </programme>
-  <programme start="20261224184206 -0300" stop="20261224190758 -0300" channel="ES3000288I">
-    <title lang="es">¡Trampa! ¡La gran ofensiva de las bestias mecánicas!</title>
-    <desc lang="es">Koji se dirige lo más rápidamente posible al laboratorio de energía fotónica para montar en el Pilder y activar de nuevo el Mazinger Z. Hasta el momento, la estrategia del Barón Ashura ha dado resultado, pero el acoplamiento del PIlder de Koji con el Súper Robot envía sus planes al traste. Mientras tanto, Nishikiori Tsubasa lleva hasta el laboratorio los restos del cuerpo del androide Gamia Q3.</desc>
+  <programme start="20261225011055 -0300" stop="20261225013634 -0300" channel="ES300029LP">
+    <title lang="es">Y así, las puertas de la noche se abren</title>
+    <desc lang="es">Tôga desafía a Utena a un duelo final, pero no para obtener “el poder para revolucionar el mundo”, sino para liberar a Utena, que vive presa en el interior de un ataúd desde su más tierna infancia.</desc>
   </programme>
   <programme start="20261224190758 -0300" stop="20261224193334 -0300" channel="ES3000288I">
     <title lang="es">El valor de un milagro</title>
@@ -36007,13 +36026,17 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">La puerta de los secretos</title>
     <desc lang="es">Tras demostrar su inocencia, el grupo de Hitomi regresa a Godassim, capital del ducado de Fleid, y conocen al duque, de regreso de una visita de inspección. Considerado traidor por Astria, Allen es rechazado por el duque de Fleid. Pero la intervención de Mirana resuelve el malentendido y Allen entra al servicio del duque. El duque inicia inmediatamente los preparativos para la batalla contra el imperio de Zaibacher. Van pide a Hitomi que utilice sus poderes para adivinar la estrategia del enemigo, pero aún bajo el shock de la visión de la muerte de Zongi, ella se niega. En el antiguo palacio de Marlene, Mirana descubre el diario secreto de su hermana. Esta descubre con estupefacción que Chid es hijo de Allen. A petición suya, Hitomi tira las cartas al príncipe de Fleid y adivina que es fruto de la relación entre Allen y Marlene. La flota de Zaibacher ataca y Van parte a defender el ducado de Fleid.</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224183000 -0300" channel="ES260000968">
-    <title lang="es">Euronews EN DIRECTO</title>
-    <desc lang="es">El canal Europeo líder en noticias internacionales. Noticias en directo las 24 horas del día, gratis, de la mano de Rakuten TV.</desc>
+  <programme start="20261225002200 -0300" stop="20261225004547 -0300" channel="ES3000288I">
+    <title lang="es">La primera cita: ¿Qué siente Keitaro?</title>
+    <desc lang="es">Kaolla inventa una máquina capaz de proyectar sueños en la televisión. En los sueños de Naru aparece un compañero suyo de clase atractivo, brillante y de buena familia. La llegada de este nuevo rival deja a Keitaro desconcertado…</desc>
   </programme>
-  <programme start="20261224183000 -0300" stop="20261224190000 -0300" channel="ES260000968">
-    <title lang="es">Euronews EN DIRECTO</title>
-    <desc lang="es">El canal Europeo líder en noticias internacionales. Noticias en directo las 24 horas del día, gratis, de la mano de Rakuten TV.</desc>
+  <programme start="20261225004547 -0300" stop="20261225010935 -0300" channel="ES3000288I">
+    <title lang="es">La chica del kendo y la leyenda del dragón. ¿Un sueño?</title>
+    <desc lang="es">Kikuko hace ver a Motoko que Keitaro la está sacando de quicio, así que decide echarlo de la residencia. Dispuesta a retarlo a un combate, Motoko descubre que Keitaro apenas puede sostenerse en pie y acaba cayendo encima de ella.</desc>
+  </programme>
+  <programme start="20261225010935 -0300" stop="20261225013322 -0300" channel="ES3000288I">
+    <title lang="es">El robo de la recaudación en la Pensión Hinata. ¡Misterio!</title>
+    <desc lang="es">Keitaro se queda dormido mientras revisa el dinero del alquiler. Después de que Kitsune lo despierte, va a lavarse la cara y al volver descubre que la recaudación ha desaparecido. Los residentes empiezan a investigar el misterioso robo…</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="ES260000968">
     <title lang="es">Euronews EN DIRECTO</title>
@@ -36059,6 +36082,14 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Euronews EN DIRECTO</title>
     <desc lang="es">El canal Europeo líder en noticias internacionales. Noticias en directo las 24 horas del día, gratis, de la mano de Rakuten TV.</desc>
   </programme>
+  <programme start="20261225003000 -0300" stop="20261225010000 -0300" channel="ES260000968">
+    <title lang="es">Euronews EN DIRECTO</title>
+    <desc lang="es">El canal Europeo líder en noticias internacionales. Noticias en directo las 24 horas del día, gratis, de la mano de Rakuten TV.</desc>
+  </programme>
+  <programme start="20261225010000 -0300" stop="20261225013000 -0300" channel="ES260000968">
+    <title lang="es">Euronews EN DIRECTO</title>
+    <desc lang="es">El canal Europeo líder en noticias internacionales. Noticias en directo las 24 horas del día, gratis, de la mano de Rakuten TV.</desc>
+  </programme>
   <programme start="20261224164919 -0300" stop="20261224192519 -0300" channel="ESAJ3800001KT">
     <title lang="es">Duelo al sol</title>
     <desc lang="es">La hermosa mestiza Pearl Chavez se convierte en pupila del primer amor de su padre muerto.</desc>
@@ -36075,9 +36106,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">¡Agáchate, maldito!</title>
     <desc lang="es">Un bandido de mala muerte y un experto en explosivos del IRA se rebelan contra el gobierno existente y se convierten en héroes de la Revolución Mexicana.</desc>
   </programme>
-  <programme start="20261224161907 -0300" stop="20261224182210 -0300" channel="ES2600004BD">
-    <title lang="es">Junglee: Alma Salvaje</title>
-    <desc lang="es">Un veterano de guerra vuelve a casa, a la reserva de elefantes de su padre, donde tendrá que luchar contra unos cazadores furtivos.</desc>
+  <programme start="20261225011620 -0300" stop="20261225031230 -0300" channel="ESAJ3800001KT">
+    <title lang="es">El dulce porvenir</title>
+    <desc lang="es">Un autobús escolar se despeña montaña abajo y se hunde en un lago helado. En el accidente mueren todos los niños del pueblo. El abogado Mitchell Stevens se entrevista con los padres y les propone llevar el caso a los tribunales.</desc>
   </programme>
   <programme start="20261224182210 -0300" stop="20261224195521 -0300" channel="ES2600004BD">
     <title lang="es">Infiltrado (Larceny)</title>
@@ -36095,10 +36126,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Isolation</title>
     <desc lang="es">Inspirada en hechos reales de una pareja que estaba de vacaciones en una isla remota de las Bahamas que son cazados por un grupo de piratas modernos.</desc>
   </programme>
-  <programme start="20261224173245 -0300" stop="20261224191422 -0300" channel="ES4100002WB">
-    <title lang="es">Blind man</title>
-    <desc lang="es">Comienza con el descubrimiento de un cadáver. Un solitario policía sospecha rápidamente de un hombre ciego, cuya minusvalía le resulta una ventaja. Empieza así una carrera contrarreloj y un duelo a muerte entre dos hombres a cuál más enigmático.</desc>
-  </programme>
   <programme start="20261224191422 -0300" stop="20261224212647 -0300" channel="ES4100002WB">
     <title lang="es">Infiel</title>
     <desc lang="es">El matrimonio de Edward y Connie Sumner parece ir bien. Pero un día, en Manhattan, Connie conoce a Paul, un atractivo coleccionista de libros de origen francés. Ambos comienzan una relación adúltera de insospechadas consecuencias...</desc>
@@ -36111,10 +36138,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Dossier K</title>
     <desc lang="es">Vincke y Verstuyft son detectives del departamento de policía de Amberes. Esta vez tienen que lidiar con la mafia albanesa y algunos problemas en su comisaría.</desc>
   </programme>
-  <programme start="20261224163228 -0300" stop="20261224185312 -0300" channel="ES500004NO">
-    <title lang="es">Héroe en dos mundos</title>
-    <desc lang="es">Kongwen Lu (Dong Zijian) es autor de una serie de novelas de fantasía que narran las aventuras de un heroico adolescente, también llamado Kongwen, en su búsqueda, bajo la guía de &#x27;Armadura negra&#x27; (Guo Jingfei), por poner fin al tiránico gobierno de Lord Redmane.</desc>
-  </programme>
   <programme start="20261224185312 -0300" stop="20261224213358 -0300" channel="ES500004NO">
     <title lang="es">Alienoid 1</title>
     <desc lang="es">La puerta del tiempo se abre entre el espadachín que quiere apoderarse de la legendaria espada divina al final de la dinastía Goryeo y aquellos que persiguen a un prisionero alienígena encarcelado en un cuerpo humano en 2022.</desc>
@@ -36126,6 +36149,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261224230844 -0300" stop="20261225005054 -0300" channel="ES500004NO">
     <title lang="es">Puertas al Infierno</title>
     <desc lang="es">La localidad de Devil&#x27;s Gate, en Dakota del Norte, hace honor a su nombre: en ella ocurren sucesos extraños, como la desaparición de Maria y de su hijo, investigada por una agente del FBI.</desc>
+  </programme>
+  <programme start="20261225005054 -0300" stop="20261225022923 -0300" channel="ES500004NO">
+    <title lang="es">Avalanche Sharks</title>
+    <desc lang="es">Es vacaciones de primavera en una estación de esquí de Estados Unidos. Los visitantes y el personal del resort son atacados por tiburones de nieve, invocados en la montaña hace mucho tiempo por chamanes indígenas americanos en busca de venganza.</desc>
   </programme>
   <programme start="20261224180000 -0300" stop="20261224200000 -0300" channel="USBD3500008IJ">
     <title lang="es">Stingray Flashback 70&#x27;s</title>
@@ -36175,10 +36202,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Stingray Classic Rock</title>
     <desc lang="es">Relive the wonders of classic rock, the sound that revolutionized the world of music from the ‘60s to the ‘80s. Listen to the genre&#x27;s biggest legends.</desc>
   </programme>
-  <programme start="20261224181533 -0300" stop="20261224190732 -0300" channel="US2600019IC">
-    <title lang="es">Bible Secrets Revealed</title>
-    <desc lang="es">Millions of people around the world look to the Bible for moral guidance.</desc>
-  </programme>
   <programme start="20261224190732 -0300" stop="20261224200001 -0300" channel="US2600019IC">
     <title lang="es">The Bible Rules</title>
     <desc lang="es">The use and abuse of alcoholic beverages goes back to deepest antiquity.</desc>
@@ -36207,9 +36230,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Bible Secrets Revealed</title>
     <desc lang="es">Millions of people around the world look to the Bible for moral guidance.</desc>
   </programme>
-  <programme start="20261224175100 -0300" stop="20261224185600 -0300" channel="USBD1200009JI">
-    <title lang="es">Tombs Of Egypt: Imhotep, The Pyramid Creator: The Secrets Of The Pharaoh&#x27;s Tombs</title>
-    <desc lang="es">Zahi Hawass digs at Egypt&#x27;s Gisr El-Mudir in search of the tomb of Imhotep near Djoser&#x27;s Step Pyramid.</desc>
+  <programme start="20261225010732 -0300" stop="20261225020001 -0300" channel="US2600019IC">
+    <title lang="es">The Bible Rules</title>
+    <desc lang="es">The use and abuse of alcoholic beverages goes back to deepest antiquity.</desc>
   </programme>
   <programme start="20261224185600 -0300" stop="20261224195900 -0300" channel="USBD1200009JI">
     <title lang="es">Besieged Fortresses</title>
@@ -36235,9 +36258,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Empire Builders: Mexico</title>
     <desc lang="es">The War of Independence results in the loss of almost half of Mexico&#x27;s territory to the U.S. and decades of instability  uprising led by priests Hidalgo and Morelos  the role of Gen. Antonio López de Santa Ana.</desc>
   </programme>
-  <programme start="20261224175057 -0300" stop="20261224184750 -0300" channel="US2200001IY">
-    <title lang="es">La Revolución de las Plumas</title>
-    <desc lang="es">El descubrimiento de la evolución permitió mejores temperaturas corporales, lo que se tradujo en una gran movilidad, incluso en climas fríos</desc>
+  <programme start="20261225011300 -0300" stop="20261225021200 -0300" channel="USBD1200009JI">
+    <title lang="es">Hidden Histories of World War II: Tiger vs Sherman: Tank Action at Rauray</title>
+    <desc lang="es">Examining a battle that highlighted the strategies the Allies used to win the war.</desc>
   </programme>
   <programme start="20261224184750 -0300" stop="20261224194646 -0300" channel="US2200001IY">
     <title lang="es">El Mundo de los Mounstros Marinos</title>
@@ -36263,13 +36286,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Sobrevivientes: Una Nueva Teoría</title>
     <desc lang="es">Nuevos hallazgos sugieren que algunos dinosaurios podrían haber sobrevivido durante generaciones en la Antártida.</desc>
   </programme>
-  <programme start="20261224181100 -0300" stop="20261224183800 -0300" channel="US5000053YV">
-    <title lang="es">Family Feud</title>
-    <desc lang="es">Hays family vs. Merritt family.</desc>
-  </programme>
-  <programme start="20261224183800 -0300" stop="20261224190400 -0300" channel="US5000053YV">
-    <title lang="es">Family Feud</title>
-    <desc lang="es">Hinesly family vs. Vernon family.</desc>
+  <programme start="20261225004834 -0300" stop="20261225015034 -0300" channel="US2200001IY">
+    <title lang="es">El Reino de los Gigantes</title>
+    <desc lang="es">Mundo dino del hemisferio sur revela especies diversificadas y de gran tamaño como al megaraptor carnívoro.</desc>
   </programme>
   <programme start="20261224190400 -0300" stop="20261224193100 -0300" channel="US5000053YV">
     <title lang="es">Family Feud</title>
@@ -36287,13 +36306,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Compilations</title>
     <desc lang="es">Steve Harvey watches the classic family competition.</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224183000 -0300" channel="USAJ3504502A">
-    <title lang="es">Race for Revenge</title>
-    <desc lang="es">A piece of paper with X3 written on it is left at the car murder scene. It turns out that there&#x27;s a son of a car racer who seeks revenge behind the murderous streak.</desc>
-  </programme>
-  <programme start="20261224183000 -0300" stop="20261224190000 -0300" channel="USAJ3504502A">
-    <title lang="es">Race for Revenge</title>
-    <desc lang="es">A revenge plot is being hatched by a brother and sister who are the orphans of a racer killed 15 years ago in what was faked to look like an accident during a race.</desc>
+  <programme start="20261225011100 -0300" stop="20261225023100 -0300" channel="US5000053YV">
+    <title lang="es">Fast Money</title>
+    <desc lang="es">Learn how you play fast money.</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="USAJ3504502A">
     <title lang="es">The Desperate Desert Race</title>
@@ -36336,12 +36351,16 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <desc lang="es">Speed chases Dr. Nitecol and Lorena, who has framed Speed as the culprit. Then, a fake Mach 5 appears in front of Speed. He chases the fake Mach 5 which can fly and is equipped with weapons that the original Mach 5 does not have.</desc>
   </programme>
   <programme start="20261225000000 -0300" stop="20261225003000 -0300" channel="USAJ3504502A">
-    <title lang="es">The Royal Racer: Part 1</title>
+    <title lang="es">The Royal Racer</title>
     <desc lang="es">The Baby Grand Prix is held to celebrate the coronation of Prince Jam of Karint Kingdom. Even though Spritle has not reached the age eligible to participate, he accidentally ends up participating in the race.</desc>
   </programme>
-  <programme start="20261224172500 -0300" stop="20261224185800 -0300" channel="US1900002QK">
-    <title lang="es">The Incredible Shrinking Man</title>
-    <desc lang="es">While on a boating trip, Scott Carey (Grant Williams) is exposed to a radioactive cloud. Nothing seems amiss at first, but several months later Scott realizes that he&#x27;s shrunk in height by several inches. He sees a doctor, who admits that he&#x27;s baffled. As Scott continues to shrink, decreasing to three feet tall, he becomes bitter, and lashes out at his wife, Louise (Randy Stuart). He begins to fear a cure will never be found -- since even as he becomes a national sensation, he&#x27;s still shrinking.</desc>
+  <programme start="20261225003000 -0300" stop="20261225010000 -0300" channel="USAJ3504502A">
+    <title lang="es">The Royal Racer</title>
+    <desc lang="es">During the race, Spritle is mistaken for Prince Jam and is attacked, making him fall to the bottom of a valley. The King and his aides believe that the Prince has died.</desc>
+  </programme>
+  <programme start="20261225010000 -0300" stop="20261225013000 -0300" channel="USAJ3504502A">
+    <title lang="es">The Car Hater</title>
+    <desc lang="es">Speed goes for a drive with Trixie and makes a new friend named Jeanine. Jeanine is a girl who is fond of automobiles and aspires someday to become a racer. However, it turns out that her father despises cars because he has lost his son in a car accident.</desc>
   </programme>
   <programme start="20261224185800 -0300" stop="20261224203100 -0300" channel="US1900002QK">
     <title lang="es">The Invisible Man Returns</title>
@@ -36359,13 +36378,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">The Invisible Woman</title>
     <desc lang="es">A screwy professor&#x27;s experiments with a gorgeous model attract the attentions of a gangster and a handsome millionaire.</desc>
   </programme>
-  <programme start="20261224180700 -0300" stop="20261224183500 -0300" channel="US1800014CG">
-    <title lang="es">Alfred Hitchcock Presents</title>
-    <desc lang="es">A woman (Nancy Gates) enlists her boyfriend&#x27;s (Ralph Meeker) help to torch her struggling business for the insurance.</desc>
-  </programme>
-  <programme start="20261224183500 -0300" stop="20261224190300 -0300" channel="US1800014CG">
-    <title lang="es">Alfred Hitchcock Presents</title>
-    <desc lang="es">A man (Robert Horton) tries to get away from one woman (Fay Spain) so he can marry another (Joyce Meadows).</desc>
+  <programme start="20261225005200 -0300" stop="20261225021200 -0300" channel="US1900002QK">
+    <title lang="es">Island of Lost Souls</title>
+    <desc lang="es">In this adaptation of H.G. Wells&#x27; novel &quot;The Island of Doctor Moreau,&quot; Edward Parker (Richard Arlen) is shipwrecked on a remote island presided over by the mysterious Dr. Moreau (Charles Laughton). Edward discovers his host is conducting genetic experiments, and presiding over a race of half-human, half-animal hybrids, including the alluring Panther Woman and the sage Sayer of the Law (Bela Lugosi). The island has become its own society, with Moreau as its god.</desc>
   </programme>
   <programme start="20261224190300 -0300" stop="20261224193100 -0300" channel="US1800014CG">
     <title lang="es">Alfred Hitchcock Presents</title>
@@ -36395,6 +36410,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Alfred Hitchcock Hour</title>
     <desc lang="es">A man&#x27;s (Tony Randall) drinking causes blackouts during which he loses both his job and his wife. With Jayne Mansfield.</desc>
   </programme>
+  <programme start="20261225002900 -0300" stop="20261225012400 -0300" channel="US1800014CG">
+    <title lang="es">Alfred Hitchcock Hour</title>
+    <desc lang="es">A greedy preacher (Peter Falk) lets an elderly woman die, then pursues her heiress niece. With Dina Merrill.</desc>
+  </programme>
   <programme start="20261224174736 -0300" stop="20261224194411 -0300" channel="USBD12000255B">
     <title lang="es">The Class of 2011 | The Official Film of the 2011 FIFA World Cup™</title>
     <desc lang="es">Japan&#x27;s shock win at the 2011 FIFA Women&#x27;s World Cup™ was one of the era&#x27;s great football fairy tales.</desc>
@@ -36414,10 +36433,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261224232015 -0300" stop="20261225013027 -0300" channel="USBD12000255B">
     <title lang="es">England v Denmark | Group D | FIFA Women&#x27;s World Cup Australia &amp; New Zealand 2023™ | Full Match Replay</title>
     <desc lang="es">Watch the full match replay between England and Denmark at Sydney Football Stadium, Sydney.</desc>
-  </programme>
-  <programme start="20261224175907 -0300" stop="20261224185903 -0300" channel="USAK3508705A">
-    <title lang="es">Fireside calm: Banff</title>
-    <desc lang="es">Add a touch of warmth to your home with the calming glow and melody of a crackling fire.</desc>
   </programme>
   <programme start="20261224185903 -0300" stop="20261224195858 -0300" channel="USAK3508705A">
     <title lang="es">Fireside calm: Banff</title>
@@ -36443,9 +36458,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Glowing Fireplace: Banff</title>
     <desc lang="es">Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
   </programme>
-  <programme start="20261224180400 -0300" stop="20261224191300 -0300" channel="US700012OU">
-    <title lang="es">Clown Fish With Music &amp; Ocean Sounds</title>
-    <desc lang="es">Clown Fish with Music and Tranquil Ocean Sounds any time of day  perfect for relaxing, studying, sleeping, meditating, date night, dinner parties and more.</desc>
+  <programme start="20261225005836 -0300" stop="20261225020000 -0300" channel="USAK3508705A">
+    <title lang="es">Glowing Fireplace: Banff</title>
+    <desc lang="es">Gather around a charming stone fireplace and enjoy the ambiance of a cozy cabin retreat.</desc>
   </programme>
   <programme start="20261224191300 -0300" stop="20261224202100 -0300" channel="US700012OU">
     <title lang="es">Tropical Fish With Music &amp; Ocean Sounds</title>
@@ -36467,9 +36482,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Ocean Vibes</title>
     <desc lang="es">A dive into the crystalline waters surrounding the pristine coral reefs of Indonesia, Fiji, the Philippines and the Maldives.</desc>
   </programme>
-  <programme start="20261224172600 -0300" stop="20261224183700 -0300" channel="USBA3800004EL">
-    <title lang="es">Crackling Fireplace 4K</title>
-    <desc lang="es">Enjoy the crackling wood and warm flames of this 4K fireplace.</desc>
+  <programme start="20261225005300 -0300" stop="20261225020000 -0300" channel="US700012OU">
+    <title lang="es">Ocean Vibes</title>
+    <desc lang="es">An exploration into the underwater kelp forests that line the North American coastline, from Alaska to Southern California.</desc>
   </programme>
   <programme start="20261224183700 -0300" stop="20261224194800 -0300" channel="USBA3800004EL">
     <title lang="es">Wood Fireplace 4K</title>
@@ -36491,6 +36506,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Fireplace Hearth 4K</title>
     <desc lang="es">Sit back, relax and enjoy the fire, in crystal clear 4K.</desc>
   </programme>
+  <programme start="20261225003000 -0300" stop="20261225014100 -0300" channel="USBA3800004EL">
+    <title lang="es">Crackling Fireplace 4K</title>
+    <desc lang="es">Enjoy the crackling wood and warm flames of this 4K fireplace.</desc>
+  </programme>
   <programme start="20261224180000 -0300" stop="20261224200000 -0300" channel="USBD3500013DG">
     <title lang="es">Stingray SPA</title>
     <desc lang="es">Calm your soul, soothe your body, and inspire your mind with purely instrumental electro-acoustic music. The Spa is home to new age and instrumental music, creating an aural landscape that will transport you to a peaceful and tranquil place.</desc>
@@ -36506,10 +36525,6 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261225000000 -0300" stop="20261225020000 -0300" channel="USBD3500013DG">
     <title lang="es">Stingray SPA</title>
     <desc lang="es">Calm your soul, soothe your body, and inspire your mind with purely instrumental electro-acoustic music. The Spa is home to new age and instrumental music, creating an aural landscape that will transport you to a peaceful and tranquil place.</desc>
-  </programme>
-  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="GB2300005ML">
-    <title lang="es">Newshour</title>
-    <desc lang="es">Latest news and in-depth analysis from around the world.</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224193000 -0300" channel="GB2300005ML">
     <title lang="es">News Live</title>
@@ -36543,9 +36558,13 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">News Live</title>
     <desc lang="es">Up-to-date news and analysis from around the world.</desc>
   </programme>
-  <programme start="20261224170000 -0300" stop="20261224190000 -0300" channel="GBBD4900001RG">
-    <title lang="es">Reuters</title>
-    <desc lang="es">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
+  <programme start="20261225003000 -0300" stop="20261225010000 -0300" channel="GB2300005ML">
+    <title lang="es">Forever Chemicals</title>
+    <desc lang="es">Pervasive and permanent, Forever Chemicals have poisoned the planet. We meet those fighting to hold someone to account.</desc>
+  </programme>
+  <programme start="20261225010000 -0300" stop="20261225013000 -0300" channel="GB2300005ML">
+    <title lang="es">News Live</title>
+    <desc lang="es">Up-to-date news and analysis from around the world.</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224210000 -0300" channel="GBBD4900001RG">
     <title lang="es">Reuters</title>
@@ -36559,9 +36578,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Reuters</title>
     <desc lang="es">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="GBBD1900009UD">
-    <title lang="es">&#x27;80s Party</title>
-    <desc lang="es">The biggest party hits of the decade.</desc>
+  <programme start="20261225010000 -0300" stop="20261225030000 -0300" channel="GBBD4900001RG">
+    <title lang="es">Reuters</title>
+    <desc lang="es">Reuters delivers fast, accurate, unbiased and trusted news around the globe.</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224200000 -0300" channel="GBBD1900009UD">
     <title lang="es">&#x27;80s Party</title>
@@ -36587,9 +36606,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">&#x27;80s Movie Soundtrack</title>
     <desc lang="es">Blockbuster music vids from blockbuster flix!</desc>
   </programme>
-  <programme start="20261224180000 -0300" stop="20261224190000 -0300" channel="GBBC2100002HP">
-    <title lang="es">&#x27;90s Party Hits</title>
-    <desc lang="es">All your favourite party anthems from the &#x27;90s</desc>
+  <programme start="20261225010000 -0300" stop="20261225020000 -0300" channel="GBBD1900009UD">
+    <title lang="es">&#x27;70s Alt Indie Hits</title>
+    <desc lang="es">Iconic indie, alternative and rock hits from the &#x27;70s era.</desc>
   </programme>
   <programme start="20261224190000 -0300" stop="20261224200000 -0300" channel="GBBC2100002HP">
     <title lang="es">Old School Hip-Hop Party</title>
@@ -36615,13 +36634,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Alt &amp; Rock Hits</title>
     <desc lang="es">Guitar-driven classics.</desc>
   </programme>
-  <programme start="20261224181711 -0300" stop="20261224183921 -0300" channel="GB500007VM">
-    <title lang="es">Episode 121</title>
-    <desc lang="es">Episode 121</desc>
-  </programme>
-  <programme start="20261224183921 -0300" stop="20261224190531 -0300" channel="GB500007VM">
-    <title lang="es">Episode 122</title>
-    <desc lang="es">Episode 122</desc>
+  <programme start="20261225010000 -0300" stop="20261225020000 -0300" channel="GBBC2100002HP">
+    <title lang="es">Hip Hop Classics</title>
+    <desc lang="es">The biggest Hip-Hop &amp; Rap videos of the &#x27;90s and &#x27;00s.</desc>
   </programme>
   <programme start="20261224190531 -0300" stop="20261224192940 -0300" channel="GB500007VM">
     <title lang="es">Episode 123</title>
@@ -36678,6 +36693,14 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261225001932 -0300" stop="20261225004342 -0300" channel="GB500007VM">
     <title lang="es">Episode 137</title>
     <desc lang="es">Episode 137</desc>
+  </programme>
+  <programme start="20261225004342 -0300" stop="20261225010552 -0300" channel="GB500007VM">
+    <title lang="es">Episode 138</title>
+    <desc lang="es">Episode 138</desc>
+  </programme>
+  <programme start="20261225010552 -0300" stop="20261225013001 -0300" channel="GB500007VM">
+    <title lang="es">Episode 139</title>
+    <desc lang="es">Episode 139</desc>
   </programme>
   <programme start="20261223210000 -0300" stop="20261223213000 -0300" channel="6a1610bebdf296985fd95603-6478acb5c83f56da796f166c">
     <title lang="es">Noticias AHORA con Julio Vaqueiro</title>
@@ -46236,6 +46259,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Nueva Zelanda vs Filipinas Grupo A Copa Mundial Femenina de la FIFA Australia &amp; Nueva Zelanda 2023™ Partido Completo</title>
     <desc lang="es">Vídeo del partido completo entre Nueva Zelanda y Filipinas jugado en el Estadio Regional de Wellington, Wellington, el martes, 25 de julio de 2023, a las 17:30 (hora local).</desc>
   </programme>
+  <programme start="20261227021659 -0300" stop="20261227043525 -0300" channel="ES:.FIFA+.be">
+    <title lang="es">Colombia vs República de Corea Grupo H Copa Mundial Femenina de la FIFA Australia &amp; Nueva Zelanda 2023™ Partido Completo</title>
+    <desc lang="es">Vídeo del partido completo entre Colombia y República de Corea jugado en el Estadio de Fútbol de Sídney, Sídney, el martes, 25 de julio de 2023, a las 12:00 (hora local).</desc>
+  </programme>
   <programme start="20261223162739 -0300" stop="20261223195120 -0300" channel="ES:.Thrillers.-.Rakuten.TV.be">
     <title lang="es">La sombra del pasado</title>
     <desc lang="es">Kurt es un joven estudiante de arte en la Alemania del Este, enamorado de su compañera de clase, Ellie. El padre de ella, no aprueba la relación de su hija y está decidido a destruirla. Ninguno de ellos sabe es que sus vidas están conectadas por un terrible crimen cometido hace décadas.</desc>
@@ -46655,6 +46682,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227003358 -0300" stop="20261227021736 -0300" channel="ES:.Pelis.Top.-.Rakuten.TV.be">
     <title lang="es">Anonymous</title>
     <desc lang="es">Alex es un joven inmigrante ucraniano que ayuda a sus padres realizando trabajos ilegales en Internet. Sye, su mejor amigo, es distribuidor en el mercado negro y ayuda a Alex a ganar dinero. Poco a poco se adentra en el mundo del cibercrimen, una forma fácil de ganar dinero..</desc>
+  </programme>
+  <programme start="20261227021737 -0300" stop="20261227040342 -0300" channel="ES:.Pelis.Top.-.Rakuten.TV.be">
+    <title lang="es">Con la magia en los zapatos</title>
+    <desc lang="es">Max Simkin (Adam Sandler) repara zapatos en una tienda neoyorquina perteneciente a su familia. Desencantado con su rutina diaria, Max tropieza con una reliquia familiar que le permite ser testigo de la vida de sus clientes a través de los zapatos que repara y ver el mundo de una forma nueva.</desc>
   </programme>
   <programme start="20261223190335 -0300" stop="20261223204836 -0300" channel="ES:.Grjngo.be">
     <title lang="es">Pampa salvaje</title>
@@ -47080,9 +47111,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Bonanza - S1 EP25 - Escape a la ponderosa</title>
     <desc lang="es">Las aventuras de Ben Cartwright y sus hijos mientras intentan defender su rancho a la vez que ayudan a la comunidad de los alrededores.</desc>
   </programme>
-  <programme start="20261223184351 -0300" stop="20261223191453 -0300" channel="ES:.Mr..Bean.-.Live.Action.be">
-    <title lang="es">Mr Bean</title>
-    <desc lang="es">Mr Bean hosts a New Year&#x27;s Eve party.</desc>
+  <programme start="20261227021919 -0300" stop="20261227041232 -0300" channel="ES:.Cine.Western.be">
+    <title lang="es">Solo los valientes</title>
+    <desc lang="es">Sigue el inquietante viaje a los corazones y las mentes de los héroes olvidados de la Segunda Guerra Mundial, los japoneses-estadounidenses.</desc>
   </programme>
   <programme start="20261223191454 -0300" stop="20261223194325 -0300" channel="ES:.Mr..Bean.-.Live.Action.be">
     <title lang="es">Mr Bean</title>
@@ -47716,6 +47747,10 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
     <title lang="es">Mr Bean</title>
     <desc lang="es">Mr Bean goes to the funfair.</desc>
   </programme>
+  <programme start="20261227022537 -0300" stop="20261227025640 -0300" channel="ES:.Mr..Bean.-.Live.Action.be">
+    <title lang="es">Mr Bean</title>
+    <desc lang="es">Mr Bean hosts a New Year&#x27;s Eve party.</desc>
+  </programme>
   <programme start="20261223190622 -0300" stop="20261223193817 -0300" channel="ES:.The.Pet.Collective.be">
     <title lang="es">Animals Unscripted</title>
     <desc lang="es">We&#x27;ve got quite the dog and pony show for you in this episode. But without the pony.</desc>
@@ -48323,5 +48358,9 @@ Viaje al centro de la tele aborda en cada una de sus entregas una temática dife
   <programme start="20261227020022 -0300" stop="20261227023117 -0300" channel="ES:.The.Pet.Collective.be">
     <title lang="es">Countdown: The Funniest Pets</title>
     <desc lang="es">We&#x27;ve got some excited doggos, a skateboarding turtle, and other irresistibly entertaining pets.</desc>
+  </programme>
+  <programme start="20261227023122 -0300" stop="20261227030217 -0300" channel="ES:.The.Pet.Collective.be">
+    <title lang="es">Countdown: The Funniest Pets</title>
+    <desc lang="es">We&#x27;ve got some cute kitties, a melodious dog, and plenty of seriously talented pets.</desc>
   </programme>
 </tv>
