@@ -79,6 +79,12 @@ jobs:
           TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
         run: python janimotion.py
 
+      - name: Ejecutar script de Japanmotion
+        env:
+          GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python japanmotion.py
+
       - name: Ejecutar script de Doble C
         env:
           GCP_SA_KEY: ${{ secrets.GCP_SA_KEY }}
