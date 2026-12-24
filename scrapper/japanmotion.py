@@ -49,7 +49,7 @@ sheet = abrir_sheet_con_reintento(SPREADSHEET_ID, NOMBRE_PESTANA)
 
 dias_mapa = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 
-# 2. Scraping Web apontando a la sección de Horarios
+# 2. Scraping Web apuntando a la sección de Horarios
 url = "https://www.japanmotion.com/horarios"
 
 with sync_playwright() as p:
@@ -60,8 +60,8 @@ with sync_playwright() as p:
         user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
     )
     page = context.new_page()
-    page.goto(url, wait_until="networkidle", timeout=60000)
-    page.wait_for_timeout(3000)
+    page.goto(url, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(4000)
 
     for _ in range(3):
         page.evaluate("window.scrollBy(0, 800)")
@@ -82,28 +82,37 @@ indice_dia = datetime.now(tz_local).weekday()
 programas_raw = []
 
 for b in bloques:
-    texto_art = b.get_text("\n", strip=True)
-    lineas = [l.strip() for l in texto_art.split("\n") if l.strip()]
-
-    hora_ini = None
-    lineas_filtradas = []
-    
-    for l in lineas:
-        match_h = re.search(r'\b\d{1,2}:\d{2}\b', l)
-        if match_h and not hora_ini:
-            hora_ini = match_h.group(0)
-            if len(hora_ini) == 4:
-                hora_ini = "0" + hora_ini
-        else:
-            if not re.search(r'^(Agendar|Google Calendar|Descargar|\.ics|18\+|13\+|TODOS|\d{1,3}\s*min)$', l, re.I):
-                lineas_filtradas.append(l)
-
-    if not hora_ini or not lineas_filtradas:
+    texto_completo = re.sub(r'\s+', ' ', b.get_text(" ", strip=True)).strip()
+    if not texto_completo or len(texto_completo) < 5:
         continue
 
-    titulo = lineas_filtradas[0]
-    descripcion = " ".join(lineas_filtradas[1:]).strip() if len(lineas_filtradas) > 1 else ""
+    # Extraer hora de inicio
+    match_h = re.search(r'\b(\d{1,2}:\d{2})\b', texto_completo)
+    if not match_h:
+        continue
+    hora_ini = match_h.group(1).zfill(5)
 
+    # Limpiar textos de UI / botones al final si aparecen
+    texto_limpio = re.sub(r'\b(Agendar|Google Calendar|Descargar|\.ics)\b', '', texto_completo, flags=re.I)
+    texto_limpio = re.sub(r'\s+', ' ', texto_limpio).strip()
+
+    # Separar usando "Horario HH:MM – HH:MM Episodio ..."
+    match_sep = re.search(
+        r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?(.+?)\s+Horario\s+\d{1,2}:\d{2}\s*[–\-]\s*\d{1,2}:\d{2}\s+(?:Episodio\s+)?(.*)$',
+        texto_limpio,
+        flags=re.I
+    )
+
+    if match_sep:
+        titulo = match_sep.group(1).strip()
+        descripcion = match_sep.group(2).strip()
+    else:
+        # Respaldo si algún bloque no trae la palabra "Horario"
+        titulo = re.sub(r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?', '', texto_limpio, flags=re.I)
+        titulo = re.sub(r'\b\d{1,2}:\d{2}\b', '', titulo).strip()
+        descripcion = ""
+
+    # Evitar duplicados inmediatos
     if programas_raw and programas_raw[-1]["inicio"] == hora_ini and programas_raw[-1]["programa"] == titulo:
         continue
 
@@ -139,4 +148,4 @@ for i in range(len(programas_raw)):
 # 5. Volcar en Google Sheets
 sheet.clear()
 sheet.update(range_name='A1', values=filas_epg)
-print(f"¡Éxito! Se actualizaron {len(filas_epg)-1} registros desde /horarios en JapanMotion.")
+print(f"¡Éxito! Se actualizaron {len(filas_epg)-1} registros desde /horarios en JapanMotion (pestaña {NOMBRE_PESTANA}).")
