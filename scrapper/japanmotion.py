@@ -98,5 +98,8 @@ for b in bloques:
     texto_limpio = re.sub(r'\s+', ' ', texto_limpio).strip()
 
     # Separar usando "Horario HH:MM – HH:MM Episodio ..."
-    match_sep = re.search(
-        r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?(.+?)\s+Horario\s+\d{1,2}:\d{2}\s*
+match_sep = re.search(
+        r'^(?:Al\s+aire\.?\s+)?(?:Programa\s+)?(.+?)\s+Horario\s+\d+:\d+\s*.\s*\d+:\d+\s+(?:Episodio\s+)?(.*)$',
+        texto_limpio,
+        flags=re.I
+    )
