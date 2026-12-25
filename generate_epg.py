@@ -139,11 +139,11 @@ CHANNELS = [
 EXTERNAL_SOURCES = [
     {
         "url": "https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/vilma/public/guia-de-programacion.xml",
-        "ids": ["ar0016","0976","0977",]
+        "ids": ["ar0016","0976","0977", "0709", "0325" ]
     },
     {
         "url": "https://epg.programadorx.cl/mdiaz/gratis.xml",
-        "ids": ["531", "532", "536", "537", "538", "539", "567", "568", "569", "581", "663", "664", "633"]
+        "ids": ["531", "532", "538", "539", "581", "663", "664"]
     },
     {
         "url": "https://i.mjh.nz/PlutoTV/mx.xml",
