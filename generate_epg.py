@@ -70,7 +70,10 @@ OFFSET_CONFIG = {
  #   "1436 ": -1, #FOXSPOPRTS (Visor)    
   #  "1411": -4, #ESPN (Visor)
     "1412": -1, #ESPN2 (Visor)
- #   "2413": -1, #ESPN3 (Visor)
+   "My Jetix Retro": -86/60,  # -1h 26m (-1.4333 hs) 
+   "Magic Kids": -3,
+ "Retro Magico": -3,
+ "RetroX TV": -3,
  #   "1418": -1, #ESPN Premium (Visor)
  #   "0856": -1, #antena3int (visor)
   #  "0927": -1, #Deportv (Visor)    
@@ -116,9 +119,9 @@ CHANNELS = [
     {"id": "nacionalclasica.ar", "name": "Radio Nacional clasica FM 96.7", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1242936527&single=true&output=csv"},
     {"id": "clasica.ar", "name": "Radio clasica", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1953325678&single=true&output=csv"},
     {"id": "ciudadmagica.ar", "name": "Ciudad Magica", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=314883977&single=true&output=csv"},
-    {"id": "retromagico.ar", "name": "Retro Magico", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1067661478&single=true&output=csv"},
-    {"id": "magickids.ar", "name": "Magic Kids", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1797674806&single=true&output=csv"},
-    {"id": "locomotion1.ar", "name": "Locomotion 1", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=309534154&single=true&output=csv"},
+   # {"id": "retromagico.ar", "name": "Retro Magico", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1067661478&single=true&output=csv"},
+   # {"id": "magickids.ar", "name": "Magic Kids", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=1797674806&single=true&output=csv"},
+   # {"id": "locomotion1.ar", "name": "Locomotion 1", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=309534154&single=true&output=csv"},
    #{"id": "aztv.ar", "name": "AZTV", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=955136670&single=true&output=csv"},
     {"id": "mitv.ar", "name": "MITV", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=1462061483&single=true&output=csv"},
     {"id": "tlmas", "name": "TLMAS", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=847582857&single=true&output=csv"},
@@ -199,7 +202,7 @@ EXTERNAL_SOURCES = [
     }, 
     {
         "url": "https://raw.githubusercontent.com/luisms123/tdt/refs/heads/master/guiacanales.xml",
-        "ids": ["Magic Kids Tv", "Ani Retro", "El Chavo", "Cine Sony"]
+        "ids": ["Magic Kids Tv", "Ani Retro", "El Chavo", "Cine Sony", "My Jetix Retro", "Magic Kids", "Retro Magico", "RetroX TV"]
     },
  #   {
  #       "url": "https://epg.pw/xmltv/epg_US.xml.gz",
