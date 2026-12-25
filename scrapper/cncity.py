@@ -157,30 +157,20 @@ def buscar_en_tmdb_espanol(titulo):
     return ""
 
 def obtener_sinopsis(nombre_programa):
-    """
-    1. Revisa si está en la DB local.
-    2. Si no, busca en TMDb.
-    3. Si falla todo, retorna cadena vacía "".
-    """
     clean = normalizar_nombre_programa(nombre_programa)
-    
     if clean in CACHE_SINOPSIS:
         return CACHE_SINOPSIS[clean]
 
     key_norm = clean.lower()
-    
-    # 1. Búsqueda en DB Local
     sinopsis_encontrada = ""
     if key_norm in SINOPSIS_DB:
         sinopsis_encontrada = SINOPSIS_DB[key_norm]
     else:
-        # Búsqueda parcial en DB local
         for k, v in SINOPSIS_DB.items():
             if k in key_norm or key_norm in k:
                 sinopsis_encontrada = v
                 break
 
-    # 2. Búsqueda en TMDb si no estuvo en DB local
     if not sinopsis_encontrada:
         sinopsis_encontrada = buscar_en_tmdb_espanol(clean)
 
@@ -192,8 +182,30 @@ def limpiar_texto_programa(texto_raw):
     texto = re.sub(r'(Agendar|Google Calendar|Descargar|\.ics|18\+|13\+|TODOS)', '', texto, flags=re.I)
     return re.sub(r'\s+', ' ', texto).strip()
 
+def hacer_clic_en_texto(page, texto_buscado, timeout_ms=10000):
+    """Busca y hace clic de forma confiable en botones/enlaces/pestañas con el texto indicado."""
+    patron = re.compile(rf'{re.escape(texto_buscado)}', re.I)
+    selectores = [
+        page.locator("button, a, [role='tab'], [role='button']").filter(has_text=patron),
+        page.get_by_text(patron)
+    ]
+    for loc in selectores:
+        cantidad = loc.count()
+        for i in range(cantidad):
+            el = loc.nth(i)
+            try:
+                if el.is_visible():
+                    el.scroll_into_view_if_needed(timeout=timeout_ms)
+                    el.click(timeout=timeout_ms)
+                    print(f"OK: clic realizado en '{texto_buscado}' (elemento #{i})")
+                    return True
+            except Exception as e:
+                print(f"Aviso: intento fallido en '{texto_buscado}' (#{i}): {e}")
+    return False
+
 # --- SCRAPING DE CNCITY ---
 url = "https://cncity.live/"
+print(f"Navegando a {url}...")
 
 with sync_playwright() as p:
     browser = p.chromium.launch(headless=True)
@@ -203,26 +215,33 @@ with sync_playwright() as p:
         user_agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36"
     )
     page = context.new_page()
-    page.goto(url, wait_until="networkidle", timeout=60000)
-    page.wait_for_timeout(3000)
+    page.goto(url, wait_until="domcontentloaded", timeout=60000)
+    page.wait_for_timeout(4000)
 
+    # Paso 1: Entrar a "Grilla"
     try:
-        grilla_btn = page.get_by_text("GRILLA", exact=False).first
-        if grilla_btn.is_visible():
-            grilla_btn.click()
-            page.wait_for_timeout(2000)
-    except Exception as e:
-        print("Aviso al ingresar a Grilla:", e)
+        page.get_by_text(re.compile(r"grilla", re.I)).first.wait_for(state="visible", timeout=15000)
+    except Exception:
+        print("Aviso: no apareció 'Grilla' antes del timeout, se intenta igual...")
 
+    if hacer_clic_en_texto(page, "GRILLA"):
+        page.wait_for_timeout(3000)
+    else:
+        print("ERROR: No se encontró un botón visible de 'GRILLA'.")
+
+    # Paso 2: Seleccionar "Argentina"
     try:
-        arg_btn = page.get_by_text("ARGENTINA", exact=False).first
-        if arg_btn.is_visible():
-            arg_btn.click()
-            page.wait_for_timeout(2000)
-    except Exception as e:
-        print("Aviso al seleccionar Argentina:", e)
+        page.get_by_text(re.compile(r"argentina", re.I)).first.wait_for(state="visible", timeout=15000)
+    except Exception:
+        print("Aviso: no apareció 'Argentina' antes del timeout, se intenta igual...")
 
-    for _ in range(3):
+    if hacer_clic_en_texto(page, "ARGENTINA"):
+        page.wait_for_timeout(3000)
+    else:
+        print("ERROR: No se encontró un botón visible de 'ARGENTINA'.")
+
+    # Scroll para asegurar carga completa de días y horarios
+    for _ in range(4):
         page.evaluate("window.scrollBy(0, 800)")
         page.wait_for_timeout(1000)
 
@@ -233,6 +252,8 @@ soup = BeautifulSoup(html_content, "html.parser")
 bloques = soup.find_all("article")
 if not bloques:
     bloques = soup.find_all(["div", "tr", "li"], class_=re.compile(r'item|card|program|schedule|show|event', re.I))
+
+print(f"Bloques HTML encontrados: {len(bloques)}")
 
 tz_local = zoneinfo.ZoneInfo("America/Argentina/Buenos_Aires")
 indice_dia = datetime.now(tz_local).weekday()
@@ -259,6 +280,10 @@ for b in bloques:
         "inicio": hora_ini,
         "programa": programa_completo
     })
+
+print(f"Programas raw extraídos: {len(programas_raw)}")
+if programas_raw:
+    print("Primeros 3 programas:", programas_raw[:3])
 
 # --- PROCESAMIENTO Y UNIFICACIÓN DE BLOQUES CONTINUOS ---
 bloques_individuales = []
@@ -315,6 +340,9 @@ for b in bloques_unificados:
     filas_epg.append([b["dia"], b["inicio"], b["fin"], b["programa"], sinopsis])
 
 # --- VOLCADO A GOOGLE SHEETS ---
+if len(filas_epg) <= 1:
+    raise RuntimeError("No se encontraron programas válidos. Se aborta para no borrar la hoja.")
+
 sheet.clear()
 sheet.update(range_name='A1', values=filas_epg)
 print(f"¡Éxito! Se actualizaron {len(filas_epg)-1} registros en CNCITY.")
