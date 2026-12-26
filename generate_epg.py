@@ -237,7 +237,7 @@ EXTERNAL_SOURCES = [
             "ES:.Stingray:.Remember.the.80’s.be", "ES:.Pelis.Top.-.Rakuten.TV.be", "ES:.Grjngo.be", "ES:.Cine.Western.be", "ES:.Mr..Bean.-.Live.Action.be", "ES:.Stingray.Naturescape.be", "ES:.The.Pet.Collective.be"
         ]
     }
-
+ }
 TIMEZONE = "America/Argentina/Buenos_Aires"
 OUTPUT_FILE = "epg.xml"
 
