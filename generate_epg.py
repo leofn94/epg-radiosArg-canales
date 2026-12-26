@@ -71,7 +71,7 @@ OFFSET_CONFIG = {
   #  "1411": -4, #ESPN (Visor)
    # "1412": -1, #ESPN2 (Visor)
    "My Jetix Retro": -86/60,  # -1h 26m (-1.4333 hs) 
- "0852": +141/60,  # +2h 21m (+2.35 hs)
+ "0852": +2.35,  # +2h 21m (+2.35 hs)
  #  "Magic Kids": -3,
  #"Retro Magico": -3,
 # "RetroX TV": -3,
