@@ -69,11 +69,12 @@ OFFSET_CONFIG = {
  #   "1409": -1, #TYC (Visor)
  #   "1436 ": -1, #FOXSPOPRTS (Visor)    
   #  "1411": -4, #ESPN (Visor)
-    "1412": -1, #ESPN2 (Visor)
+   # "1412": -1, #ESPN2 (Visor)
    "My Jetix Retro": -86/60,  # -1h 26m (-1.4333 hs) 
-   "Magic Kids": -3,
- "Retro Magico": -3,
- "RetroX TV": -3,
+ "0852": +141/60,  # +2h 21m (+2.35 hs)
+ #  "Magic Kids": -3,
+ #"Retro Magico": -3,
+# "RetroX TV": -3,
  #   "1418": -1, #ESPN Premium (Visor)
  #   "0856": -1, #antena3int (visor)
   #  "0927": -1, #Deportv (Visor)    
@@ -130,8 +131,8 @@ CHANNELS = [
     {"id": "cncity", "name": "cncity", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=1238408252&single=true&output=csv"},
     {"id": "japanmotion", "name": "japanmotion", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=221238100&single=true&output=csv"},
     {"id": "janimotion", "name": "janimotion", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=2002001281&single=true&output=csv"},
-    {"id": "telered.ar", "name": "Telered", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=763195247&single=true&output=csv"},
-    {"id": "telesistema.ar", "name": "telesistema", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=503971923&single=true&output=csv"},
+   # {"id": "telered.ar", "name": "Telered", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=763195247&single=true&output=csv"},
+  #  {"id": "telesistema.ar", "name": "telesistema", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vQ1YPyXdfmd2n7W6tAEnS_7aPb1r9j8fmdF_XP-jxi5cYdcZwkx_4t5OEIqYpGzr98wcF4nHUzhbval/pub?gid=503971923&single=true&output=csv"},
     {"id": "doble.c.tv", "name": "doble c", "url": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRoaVOmEUs9dT2eRhSAoRmxtgBY6IKP0sgJafidJrzs48xy7ndV-KBLP_c7wIi0dDpp7fPJseFUnXLo/pub?gid=189958868&single=true&output=csv"}
 ]
 
@@ -139,7 +140,13 @@ CHANNELS = [
 EXTERNAL_SOURCES = [
     {
         "url": "https://raw.githubusercontent.com/Puticastillo/EPGCL/refs/heads/main/vilma/public/guia-de-programacion.xml",
-        "ids": ["ar0016","0976","0977", "0709", "0325" ]
+        "ids": [
+            "0204", "0205", "0206", "0209", "0210", "0213", "0215", "0218", "0302", "0308", "0318", "0325", "0411", "0412", "0413", "0414", "0415", "0416", "0417", "0418", "0429", "0431", "0432", "0433",
+            "0528", "0605", "0607", "0619", "0621", "0622", "0623", "0625", "0629", "0636", "0643", "0702", "0703", "0704", "0705", "0707", "0709", "0802", "0805", "0806", "0807", "0808", "0809", "0810", 
+            "0811", "0812", "0815", "0818", "0820", "0821", "0822", "0823", "0824", "0827", "0829", "0831", "0832", "0838", "0839", "0840", "0842", "0844", "0845", "0846", "0850", "0851", "0852", "0855",
+            "0856", "0859", "0976", "0977", "1409", "1436", "1604", "1610", "1813", "1814", "1836", "1841", "2706", "2813", "2834", "3701", "3801", "ar0001", "ar0002", "ar0003", "ar0004", "ar0005", "ar0008",
+            "ar0011", "ar0012", "ar0013", "ar0014", "ar0015", "ar0016"
+        ]
     },
     {
         "url": "https://epg.programadorx.cl/mdiaz/gratis.xml",
@@ -147,79 +154,89 @@ EXTERNAL_SOURCES = [
     },
     {
         "url": "https://i.mjh.nz/PlutoTV/mx.xml",
-        "ids": ["66a11a21a79dea0008aa90ca", "5de5758e1a30dc00094fcd6c", "63a084934734f30007457b2c", "6894fc3f66f164e402f4fd14", "6894febddbd49c964f3b66c8", "5dcde17bf6591d0009839e02", "6870072ca9d5c45c3e9466f1", 
-                "645952687cb4b100084ed52e","6824cda00101510f9eeaa011", "6254598f5083f800076d8563", "609ae5cd48d3200007b0a98e","65df731cec9fda0008b7aa8d", "65df7272ec9fda0008b7a970", "65df73520d4561000817c29b",
-                "65df72db18036500081a8292", "5dcde1317578340009b751d0", "65662f8a2c46f300088a84cc","6479ff1c17f5e10008ad2797", "655f62ff954b020008c91ec6", "5de802659167b10009e7deba","5ff608e60e2996000768c366", 
-                "5f2817d3d7573a00080f9175","5dcde437229eff00091b6c30", "5e972a21ad709d00074195ba", "5dcb62e63d4d8f0009f36881","5ddc4e8bcbb9010009b4e84f", "5dcddf1ed95e740009fef7ab","66997d18a1b69e00082ee85f"]
+        "ids": [
+            "66a11a21a79dea0008aa90ca", "5de5758e1a30dc00094fcd6c", "63a084934734f30007457b2c", "6894fc3f66f164e402f4fd14", "6894febddbd49c964f3b66c8", "5dcde17bf6591d0009839e02", "6870072ca9d5c45c3e9466f1", 
+            "645952687cb4b100084ed52e", "6824cda00101510f9eeaa011", "6254598f5083f800076d8563", "609ae5cd48d3200007b0a98e", "65df731cec9fda0008b7aa8d", "65df7272ec9fda0008b7a970", "65df73520d4561000817c29b", 
+            "65df72db18036500081a8292", "5dcde1317578340009b751d0", "65662f8a2c46f300088a84cc", "6479ff1c17f5e10008ad2797", "655f62ff954b020008c91ec6", "5de802659167b10009e7deba", "5ff608e60e2996000768c366",
+            "5f2817d3d7573a00080f9175", "5dcde437229eff00091b6c30", "5e972a21ad709d00074195ba", "5dcb62e63d4d8f0009f36881", "5ddc4e8bcbb9010009b4e84f", "5dcddf1ed95e740009fef7ab", "66997d18a1b69e00082ee85f"
+        ]
     },
     {
         "url": "https://i.mjh.nz/SamsungTVPlus/es.xml.gz",
-        "ids": ["ES3400004SS", "ESBC1700004PX", "ESBC2700003T8", "ESBC40000248", "ESBC2700002LO", "ES300029LP", "ES3000288I", "ES260000968", "ESAJ3800001KT", "ES2600004BD", "ES4100002WB", "ES500004NO"
-               ]
+        "ids": [
+            "ES3400004SS", "ESBC1700004PX", "ESBC2700003T8", "ESBC40000248", "ESBC2700002LO", "ES300029LP", "ES3000288I", "ES260000968", "ESAJ3800001KT", "ES2600004BD", "ES4100002WB", "ES500004NO"
+        ]
     },
     {
         "url": "https://i.mjh.nz/SamsungTVPlus/us.xml.gz",
-        "ids": ["USBD3500008IJ","USBD35000149S", "USBD35000180U", "US2600019IC","USBD1200009JI", "US2200001IY", "US5000053YV", "USAJ3504502A", "US1900002QK", "US1800014CG", "USBD12000255B",
-               "USAK3508705A", "US700012OU", "USBA3800004EL", "USBD3500013DG"]
+        "ids": [
+            "USBD3500008IJ", "USBD35000149S", "USBD35000180U", "US2600019IC", "USBD1200009JI", "US2200001IY", "US5000053YV", "USAJ3504502A", "US1900002QK", "US1800014CG", "USBD12000255B", "USAK3508705A",
+            "US700012OU", "USBA3800004EL", "USBD3500013DG"
+        ]
     },
     {
         "url": "https://i.mjh.nz/SamsungTVPlus/gb.xml.gz",
-        "ids": ["GB2300005ML", "GBBD4900001RG", "GBBD1900009UD", "GBBC2100002HP", "GB500007VM"]
+        "ids": [
+            "GB2300005ML", "GBBD4900001RG", "GBBD1900009UD", "GBBC2100002HP", "GB500007VM"
+        ]
+    },
+ {
+        "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml.gz",
+        "ids": [
+            "6a1610bebdf296985fd95603-6478acb5c83f56da796f166c", "6a1610bebdf296985fd95603-6571f43a1d2aae780d597196", "6a1610bebdf296985fd95603-5fc70600dd53a6002d8f93ca",
+            "6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a", "6a1610bebdf296985fd95603-68fafc6e558214386ab7ca3a", "6a1610bebdf296985fd95603-688006e7015fe7e375a1a0ac",
+            "6a1610bebdf296985fd95603-6889430a3b7708975e7c07e3", "6a1610bebdf296985fd95603-6876f76054325376973fd314", "6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc", 
+            "6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a","6a1610bebdf296985fd95603-5eea605574085f0040ddc791", "6a1610bebdf296985fd95603-5f5132e362fe160040f26c15",
+            "6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c442a", "6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf","6a1610bebdf296985fd95603-62d1efa6c33948ea4ceedbcf",
+            "6a1610bebdf296985fd95603-66a2e7fe94b6a49cb5054d7b", "6a1610bebdf296985fd95603-5eea605674085f0040ddc7a6", "6a1610bebdf296985fd95603-689fb7110a486aeba3c7917c",
+            "6a1610bebdf296985fd95603-62d7f68fb19cbf65dc7bef7d"
+        ]
     },
     {
-        "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml.gz",
-        "ids": ["6a1610bebdf296985fd95603-6478acb5c83f56da796f166c", "6a1610bebdf296985fd95603-6571f43a1d2aae780d597196", "6a1610bebdf296985fd95603-5fc70600dd53a6002d8f93ca",
-                "6a1610bebdf296985fd95603-646fab0e43d6d6838db81a6a", "6a1610bebdf296985fd95603-68fafc6e558214386ab7ca3a", "6a1610bebdf296985fd95603-688006e7015fe7e375a1a0ac",
-                "6a1610bebdf296985fd95603-6889430a3b7708975e7c07e3", "6a1610bebdf296985fd95603-6876f76054325376973fd314", "6a1610bebdf296985fd95603-5eea71d65252710041e0ccbc",
-                "6a1610bebdf296985fd95603-64b710b44612b1f48e9ad31a", "6a1610bebdf296985fd95603-5eea605574085f0040ddc791", "6a1610bebdf296985fd95603-5f5132e362fe160040f26c15",
-                "6a1610bebdf296985fd95603-5ef4e1b40d9ad000423c442a", "6a1610bebdf296985fd95603-63dea56a2a2abb171ff6dadf", "6a1610bebdf296985fd95603-62d1efa6c33948ea4ceedbcf", 
-                "6a1610bebdf296985fd95603-66a2e7fe94b6a49cb5054d7b", "6a1610bebdf296985fd95603-5eea605674085f0040ddc7a6", "6a1610bebdf296985fd95603-689fb7110a486aeba3c7917c",
-               "6a1610bebdf296985fd95603-62d7f68fb19cbf65dc7bef7d"]
+        "url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
+        "ids": ["plex.tv.Deal.Or.No.Deal.plex", "plex.tv.Family.Feud.plex", "plex.tv.FIFA+.plex"]
     },
-     {
-         "url": "https://epgshare01.online/epgshare01/epg_ripper_PLEX1.xml.gz",
-         "ids": ["plex.tv.Deal.Or.No.Deal.plex", "plex.tv.Family.Feud.plex", "plex.tv.FIFA+.plex"]
-     },
     {
         "url": "https://i.mjh.nz/Plex/mx.xml",
-        "ids": ["608049aefa2b8ae93c2c3a63-67642f277c5e3b38af72dcdb", "608049aefa2b8ae93c2c3a63-6684374320f405b792a3b6b3", "608049aefa2b8ae93c2c3a63-66843a1f20f405b792a3b6b5", 
-                "608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7", "608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3"]
+        "ids": [
+            "608049aefa2b8ae93c2c3a63-67642f277c5e3b38af72dcdb", "608049aefa2b8ae93c2c3a63-6684374320f405b792a3b6b3", "608049aefa2b8ae93c2c3a63-66843a1f20f405b792a3b6b5",
+            "608049aefa2b8ae93c2c3a63-6685abbe59703916799193a7", "608049aefa2b8ae93c2c3a63-668434f6a017b7e51aeb28d3"
+        ]
     },
     {
         "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/refs/heads/master/Plex/es.xml",
-        "ids": ["643054b1fc3be59477853717-66840a26cd6f1d3940941155", "643054b1fc3be59477853717-66841b30702b9db9f18177258", 
-                "643054b1fc3be59477853717-692235265cbe620c1f9b6bc7", "643054b1fc3be59477853717-692234015028288613484a8a", "643054b1fc3be59477853717-6922322350fe592fd6d5b7e6",
-                "643054b1fc3be59477853717-66840253cd6f1d394094114f", "643054b1fc3be59477853717-6490e17c18a55242eea95991", "643054b1fc3be59477853717-668420c2cd6f1d3940941157",
-                "643054b1fc3be59477853717-6922338150fe592fd6d5b7e8", "643054b1fc3be59477853717-6683fcdf702b9db9f8177252", "643054b1fc3be59477853717-60089d97f682a3002c34829d",  
-                "643054b1fc3be59477853717-64d79408e5f67b0fab47ff24", "643054b1fc3be59477853717-666e23e4d91d13cb4c8cbb79", "643054b1fc3be59477853717-65e9d0ad8fe4ef7053c3c872",
-                "643054b1fc3be59477853717-6662984e346b86608532dbdf", "643054b1fc3be59477853717-66ea174c9502c5778b828d47", "643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0",
-                "643054b1fc3be59477853717-62fbf36c1567211fdb82e920", "643054b1fc3be59477853717-5f170d61b898490041b49369"]
-    }, 
+        "ids": [
+            "643054b1fc3be59477853717-66840a26cd6f1d3940941155",
+            "643054b1fc3be59477853717-66841b30702b9db9f18177258", "643054b1fc3be59477853717-692235265cbe620c1f9b6bc7", "643054b1fc3be59477853717-692234015028288613484a8a", 
+            "643054b1fc3be59477853717-6922322350fe592fd6d5b7e6", "643054b1fc3be59477853717-66840253cd6f1d394094114f", "643054b1fc3be59477853717-6490e17c18a55242eea95991", 
+            "643054b1fc3be59477853717-668420c2cd6f1d3940941157", "643054b1fc3be59477853717-6922338150fe592fd6d5b7e8", "643054b1fc3be59477853717-6683fcdf702b9db9f8177252",
+            "643054b1fc3be59477853717-60089d97f682a3002c34829d", "643054b1fc3be59477853717-64d79408e5f67b0fab47ff24", "643054b1fc3be59477853717-666e23e4d91d13cb4c8cbb79",
+            "643054b1fc3be59477853717-65e9d0ad8fe4ef7053c3c872", "643054b1fc3be59477853717-6662984e346b86608532dbdf", "643054b1fc3be59477853717-66ea174c9502c5778b828d47",
+            "643054b1fc3be59477853717-69a1fe1b0f8d297b3f6ac0f0", "643054b1fc3be59477853717-62fbf36c1567211fdb82e920", "643054b1fc3be59477853717-5f170d61b898490041b49369"
+        ]
+    },
     {
         "url": "https://raw.githubusercontent.com/luisms123/tdt/refs/heads/master/guiacanales.xml",
-        "ids": ["Magic Kids Tv", "Ani Retro", "El Chavo", "Cine Sony", "My Jetix Retro", "Magic Kids", "Retro Magico", "RetroX TV"]
+        "ids": [
+            "Magic Kids Tv", "Ani Retro", "El Chavo", "Cine Sony", "My Jetix Retro", "Magic Kids", "Retro Magico", "Tv Retro Palmares", "TeleRed", "Telesistema", "TalTal TV", 
+            "Dreiko TV", "TVS Retro", "Cinema Platino"
+        ]
     },
- #   {
- #       "url": "https://epg.pw/xmltv/epg_US.xml.gz",
- #       "ids": ["464956", "464775"]
- #   },
+    # {
+    #     "url": "https://epg.pw/xmltv/epg_US.xml.gz",
+    #     "ids": ["464956", "464775"]
+    # },
     {
         "url": "https://epgshare01.online/epgshare01/epg_ripper_ES1.xml.gz",
         "ids": ["TCM.es", "M+.Clásicos.es", "Canal.24.h.es"]
     },
     {
         "url": "https://epgshare01.online/epgshare01/epg_ripper_RAKUTEN1.xml.gz",
-        "ids": ["ES:.That`s.80s.be", "ES:.That`s.90s00s.be", "ES:.That`s.ROCK.be", "ES:.Sci-Fi.-.Rakuten.TV.be", "ES:.Películas.de.Acción.-.Rakuten.TV.be", "ES:.FIFA+.be", 
-                "ES:.Thrillers.-.Rakuten.TV.be", "ES:.Stingray:.Remember.the.80’s.be", "ES:.Pelis.Top.-.Rakuten.TV.be", "ES:.Grjngo.be", "ES:.Cine.Western.be",
-                "ES:.Mr..Bean.-.Live.Action.be", "ES:.Stingray.Naturescape.be", "ES:.The.Pet.Collective.be"]
+        "ids": [
+            "ES:.That`s.90s00s.be", "ES:.That`s.ROCK.be", "ES:.Sci-Fi.-.Rakuten.TV.be", "ES:.Películas.de.Acción.-.Rakuten.TV.be", "ES:.FIFA+.be", "ES:.Thrillers.-.Rakuten.TV.be",
+            "ES:.Stingray:.Remember.the.80’s.be", "ES:.Pelis.Top.-.Rakuten.TV.be", "ES:.Grjngo.be", "ES:.Cine.Western.be", "ES:.Mr..Bean.-.Live.Action.be", "ES:.Stingray.Naturescape.be", "ES:.The.Pet.Collective.be"
+        ]
     }
-  # ,
-    
-  #  {
-  #      "url": "https://helmerluzo.github.io/RakutenTV_HL/epg/RakutenTV.xml.gz",
-  #      "ids": ["top-movies-rakuten-tv", "grjngo-es", "that-s-90s00s", "that-s-rock"]
-  #  }
-]
 
 TIMEZONE = "America/Argentina/Buenos_Aires"
 OUTPUT_FILE = "epg.xml"
