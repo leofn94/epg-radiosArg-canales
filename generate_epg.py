@@ -52,7 +52,7 @@ OFFSET_CONFIG = {
 #    "1813": -4, # HBO(visor)
  #   "2813": -4, # HBO oeste(visor)
  #   "0815": -4, # HBO +(visor)
- #   "1814": -4, # HBO 2(visor)
+#    "1814": -4, # HBO 2(visor)
  #   "0820": -4, # HBO Xtreme(visor)
  #   "0818": -4, # HBO mundo(visor)
 #    "1806": -1, # Sony(visor)
@@ -180,7 +180,7 @@ EXTERNAL_SOURCES = [
             "GB2300005ML", "GBBD4900001RG", "GBBD1900009UD", "GBBC2100002HP", "GB500007VM"
         ]
     },
- {
+    {
         "url": "https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/Plex/us.xml.gz",
         "ids": [
             "6a1610bebdf296985fd95603-6478acb5c83f56da796f166c", "6a1610bebdf296985fd95603-6571f43a1d2aae780d597196", "6a1610bebdf296985fd95603-5fc70600dd53a6002d8f93ca",
@@ -237,7 +237,8 @@ EXTERNAL_SOURCES = [
             "ES:.Stingray:.Remember.the.80’s.be", "ES:.Pelis.Top.-.Rakuten.TV.be", "ES:.Grjngo.be", "ES:.Cine.Western.be", "ES:.Mr..Bean.-.Live.Action.be", "ES:.Stingray.Naturescape.be", "ES:.The.Pet.Collective.be"
         ]
     }
- }
+]
+
 TIMEZONE = "America/Argentina/Buenos_Aires"
 OUTPUT_FILE = "epg.xml"
 
